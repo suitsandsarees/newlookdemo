@@ -1,0 +1,2419 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#651f36">
+
+    <title>Pakistani Suits | New Look Suits & Sarees</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Jost:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- ORIGINAL HOMEPAGE CSS AND JAVASCRIPT -->
+
+    <link rel="stylesheet" href="./style.css">
+
+    <script src="./script.js" defer></script>
+
+    <style>
+
+        /* =====================================
+           PAKISTANI SUITS PAGE COLOURS
+        ===================================== */
+
+        .ps-page {
+
+            --ps-wine: #651f36;
+            --ps-dark-wine: #451124;
+            --ps-gold: #b79560;
+            --ps-light-gold: #efd3a4;
+            --ps-ivory: #f9f5ee;
+            --ps-white: #ffffff;
+            --ps-text: #292222;
+            --ps-muted: #80736e;
+            --ps-whatsapp: #198754;
+
+            background: var(--ps-ivory);
+            color: var(--ps-text);
+            font-family: 'Jost', sans-serif;
+
+        }
+
+        /* =====================================
+           ROYAL LANDING PAGE BACKGROUND
+        ===================================== */
+
+        .ps-heading {
+
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+            padding: 20px;
+
+            background:
+                radial-gradient(
+                    ellipse at top,
+                    #873d52,
+                    transparent 75%
+                ),
+                var(--ps-dark-wine);
+
+            color: var(--ps-light-gold);
+
+        }
+
+        .ps-heading::before {
+
+            content: "";
+            position: absolute;
+            inset: 0;
+
+            background-image:
+                repeating-linear-gradient(
+                    45deg,
+                    transparent 0,
+                    transparent 32px,
+                    #b7956010 32px,
+                    #b7956010 33px
+                );
+
+            pointer-events: none;
+
+        }
+
+        .ps-heading-frame {
+
+            position: relative;
+            padding: 35px 20px;
+            border: 1px solid #b7956099;
+            outline: 1px solid #b7956044;
+            outline-offset: -7px;
+
+        }
+
+        .ps-heading-eyebrow {
+
+            font-size: 11px;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            color: var(--ps-light-gold);
+
+        }
+
+        .ps-crown {
+
+            color: var(--ps-gold);
+            font-size: 30px;
+            margin: 15px 0 8px;
+
+        }
+
+        .ps-heading h1 {
+
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(45px, 7vw, 100px);
+            font-weight: 500;
+            line-height: 1.1;
+            color: #fff1d7;
+
+        }
+
+        .ps-heading h1 em {
+
+            font-weight: 400;
+            color: #e7c58d;
+
+        }
+
+        .ps-divider {
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            margin: 17px auto;
+            color: var(--ps-gold);
+
+        }
+
+        .ps-divider::before,
+        .ps-divider::after {
+
+            content: "";
+            height: 1px;
+            width: 65px;
+            background: var(--ps-gold);
+
+        }
+
+        .ps-divider i {
+
+            font-size: 9px;
+
+        }
+
+        .ps-heading p {
+
+            font-size: 13px;
+            line-height: 1.8;
+            color: #f0dfcc;
+
+        }
+
+        .ps-heading-tagline {
+
+            display: block;
+            margin-top: 17px;
+            font-size: 10px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+
+        }
+
+        /* =====================================
+           ANIMATED 40% DISCOUNT BANNER
+        ===================================== */
+
+        .ps-offer-banner {
+
+            position: relative;
+            overflow: hidden;
+            padding: 14px 0;
+
+            background: linear-gradient(
+                90deg,
+                #b79560,
+                #efd3a4,
+                #b79560
+            );
+
+            border-top: 1px solid #a7834b;
+            border-bottom: 1px solid #a7834b;
+
+        }
+
+        .ps-offer-track {
+
+            display: flex;
+            width: max-content;
+            animation: psOfferScroll 20s linear infinite;
+
+        }
+
+        .ps-offer-group {
+
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+
+        }
+
+        .ps-offer-item {
+
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 0 35px;
+            white-space: nowrap;
+            color: var(--ps-dark-wine);
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 2px;
+
+        }
+
+        .ps-offer-item i {
+
+            font-size: 10px;
+
+        }
+
+        @keyframes psOfferScroll {
+
+            from {
+
+                transform: translateX(0);
+
+            }
+
+            to {
+
+                transform: translateX(-50%);
+
+            }
+
+        }
+
+        .ps-offer-banner:hover .ps-offer-track,
+        .ps-offer-banner.paused .ps-offer-track {
+
+            animation-play-state: paused;
+
+        }
+
+        .ps-offer-pause {
+
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: 0;
+            width: 42px;
+            border: none;
+            border-left: 1px solid var(--ps-gold);
+            background: #e7cc9e;
+            color: var(--ps-dark-wine);
+            cursor: pointer;
+
+        }
+
+        /* =====================================
+           BREADCRUMB
+        ===================================== */
+
+        .ps-breadcrumb {
+
+            max-width: 1500px;
+            margin: auto;
+            padding: 20px 5%;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+            color: var(--ps-muted);
+            font-size: 12px;
+
+        }
+
+        .ps-breadcrumb a {
+
+            color: var(--ps-wine);
+            text-decoration: none;
+
+        }
+
+        .ps-breadcrumb i {
+
+            font-size: 9px;
+            color: var(--ps-gold);
+
+        }
+
+        /* =====================================
+           COLLECTION SECTION
+        ===================================== */
+
+        .ps-products-section {
+
+            max-width: 1500px;
+            margin: auto;
+            padding: 20px 4% 60px;
+
+        }
+
+        .ps-section-heading {
+
+            text-align: center;
+            margin-bottom: 30px;
+
+        }
+
+        .ps-eyebrow {
+
+            font-size: 11px;
+            color: var(--ps-gold);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+
+        }
+
+        .ps-section-heading h2 {
+
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(35px, 5vw, 60px);
+            font-weight: 600;
+            color: var(--ps-wine);
+            margin-top: 8px;
+
+        }
+
+        .ps-section-heading p {
+
+            font-size: 13px;
+            line-height: 1.8;
+            color: var(--ps-muted);
+
+        }
+
+        .ps-product-toolbar {
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 16px;
+            margin-bottom: 22px;
+            border-bottom: 1px solid #b7956040;
+            font-size: 13px;
+            color: var(--ps-muted);
+
+        }
+
+        .ps-product-toolbar strong {
+
+            color: var(--ps-wine);
+            font-weight: 500;
+
+        }
+
+        /* =====================================
+           ALL 20 PRODUCT CARDS
+        ===================================== */
+
+        .ps-product-grid {
+
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 24px;
+
+        }
+
+        .ps-product-card {
+
+            min-width: 0;
+            overflow: hidden;
+            background: var(--ps-white);
+            border: 1px solid #b7956040;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px #4511240a;
+
+            transition:
+                transform 0.35s,
+                box-shadow 0.35s;
+
+        }
+
+        .ps-product-card:hover {
+
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px #4511241a;
+
+        }
+
+        /* =====================================
+           PRODUCT IMAGE AREA
+
+           All 20 cards remain visible even
+           before uploading product photos.
+        ===================================== */
+
+        .ps-product-image {
+
+            position: relative;
+            width: 100%;
+            aspect-ratio: 2 / 3;
+            overflow: hidden;
+            background-color: #eee6dc;
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+
+        }
+
+        .ps-product-image.has-image {
+
+            cursor: zoom-in;
+
+        }
+
+        /* =====================================
+           SALE AND DISCOUNT BADGES
+        ===================================== */
+
+        .ps-sale-badge {
+
+            position: absolute;
+            top: 12px;
+            left: 10px;
+            padding: 6px 11px;
+            background: var(--ps-wine);
+            color: var(--ps-white);
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 1px;
+            border-radius: 3px;
+
+        }
+
+        .ps-discount-badge {
+
+            position: absolute;
+            top: 12px;
+            right: 10px;
+            padding: 6px 10px;
+            background: var(--ps-light-gold);
+            color: var(--ps-dark-wine);
+            font-size: 11px;
+            font-weight: 700;
+            border-radius: 3px;
+
+        }
+
+        .ps-zoom-button {
+
+            display: none;
+            position: absolute;
+            bottom: 12px;
+            right: 12px;
+            width: 35px;
+            height: 35px;
+            place-items: center;
+            border-radius: 50%;
+            border: none;
+            background: #ffffffeb;
+            color: var(--ps-wine);
+            font-size: 14px;
+            cursor: pointer;
+
+        }
+
+        .has-image .ps-zoom-button {
+
+            display: grid;
+
+        }
+
+        /* =====================================
+           PRODUCT DETAILS
+        ===================================== */
+
+        .ps-product-details {
+
+            padding: 17px 14px;
+
+        }
+
+        .ps-product-code {
+
+            display: block;
+            color: var(--ps-muted);
+            font-size: 10px;
+            letter-spacing: 1.5px;
+
+        }
+
+        .ps-product-name {
+
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 23px;
+            line-height: 1.2;
+            font-weight: 700;
+            color: var(--ps-wine);
+            margin: 7px 0 12px;
+
+        }
+
+        .ps-price-row {
+
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 9px;
+            margin-bottom: 15px;
+
+        }
+
+        .ps-current-price {
+
+            color: var(--ps-wine);
+            font-size: 20px;
+            font-weight: 600;
+
+        }
+
+        .ps-old-price {
+
+            color: var(--ps-muted);
+            font-size: 13px;
+            text-decoration: line-through;
+
+        }
+
+        /* =====================================
+           BUY VIA WHATSAPP BUTTON
+        ===================================== */
+
+        .ps-buy-button {
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 12px 6px;
+            border-radius: 6px;
+            background: var(--ps-whatsapp);
+            color: white;
+            font-size: 12px;
+            font-weight: 500;
+            text-decoration: none;
+            transition: background 0.3s;
+
+        }
+
+        .ps-buy-button:hover {
+
+            background: #116b41;
+            color: white;
+
+        }
+
+        .ps-buy-button i {
+
+            font-size: 18px;
+
+        }
+
+        /* =====================================
+           CUSTOMER ASSISTANCE
+        ===================================== */
+
+        .ps-assistance {
+
+            background: #eee4d6;
+            text-align: center;
+            padding: 45px 20px;
+            border-top: 1px solid #b7956040;
+
+        }
+
+        .ps-assistance > i {
+
+            color: var(--ps-gold);
+            font-size: 27px;
+            margin-bottom: 12px;
+
+        }
+
+        .ps-assistance h2 {
+
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--ps-wine);
+            font-size: 40px;
+            font-weight: 600;
+
+        }
+
+        .ps-assistance p {
+
+            max-width: 550px;
+            margin: 12px auto 22px;
+            color: var(--ps-muted);
+            font-size: 13px;
+            line-height: 1.8;
+
+        }
+
+        .ps-assistance-button {
+
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 13px 26px;
+            background: var(--ps-whatsapp);
+            color: white;
+            border-radius: 5px;
+            font-size: 14px;
+            text-decoration: none;
+
+        }
+
+        .ps-assistance-button i {
+
+            font-size: 21px;
+
+        }
+
+        /* =====================================
+           FOOTER
+        ===================================== */
+
+        .ps-footer {
+
+            background: var(--ps-dark-wine);
+            color: var(--ps-light-gold);
+            text-align: center;
+            padding: 40px 15px 25px;
+
+        }
+
+        .ps-footer h2 {
+
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 36px;
+            letter-spacing: 4px;
+
+        }
+
+        .ps-footer-subtitle {
+
+            font-size: 10px;
+            letter-spacing: 4px;
+
+        }
+
+        .ps-footer-links {
+
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 24px;
+            margin: 25px 0;
+            font-size: 13px;
+
+        }
+
+        .ps-footer-links a {
+
+            color: var(--ps-light-gold);
+            text-decoration: none;
+
+        }
+
+        .ps-social-links {
+
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            font-size: 23px;
+            margin-bottom: 25px;
+
+        }
+
+        .ps-social-links a {
+
+            color: var(--ps-light-gold);
+
+        }
+
+        .ps-copyright {
+
+            border-top: 1px solid #b7956040;
+            padding-top: 20px;
+            font-size: 11px;
+
+        }
+
+        /* =====================================
+           FLOATING WHATSAPP
+        ===================================== */
+
+        .ps-floating-whatsapp {
+
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 55px;
+            height: 55px;
+            display: grid;
+            place-items: center;
+            background: #25d366;
+            color: white;
+            border-radius: 50%;
+            font-size: 30px;
+            z-index: 90;
+            box-shadow: 0 5px 20px #00000030;
+            text-decoration: none;
+
+        }
+
+        /* =====================================
+           FULLSCREEN IMAGE PREVIEW
+        ===================================== */
+
+        .ps-image-modal {
+
+            position: fixed;
+            inset: 0;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            max-width: none;
+            max-height: none;
+            border: none;
+            background: #101010;
+            color: white;
+
+        }
+
+        .ps-image-modal[open] {
+
+            display: flex;
+            flex-direction: column;
+
+        }
+
+        .ps-image-modal::backdrop {
+
+            background: #000000;
+
+        }
+
+        .ps-modal-toolbar {
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 15px;
+
+        }
+
+        .ps-modal-title {
+
+            font-size: 14px;
+
+        }
+
+        .ps-modal-controls {
+
+            display: flex;
+            align-items: center;
+            gap: 8px;
+
+        }
+
+        .ps-modal-controls button {
+
+            min-width: 36px;
+            height: 36px;
+            padding: 0 10px;
+            border: 1px solid #777;
+            border-radius: 5px;
+            background: #292929;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+
+        }
+
+        .ps-modal-image-area {
+
+            flex: 1;
+            min-height: 0;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            touch-action: none;
+
+        }
+
+        .ps-modal-image-area img {
+
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            transform-origin: center;
+            user-select: none;
+            -webkit-user-drag: none;
+            cursor: grab;
+
+        }
+
+        .ps-zoom-instruction {
+
+            text-align: center;
+            color: #bbbbbb;
+            font-size: 12px;
+            padding: 14px;
+
+        }
+
+        /* =====================================
+           TABLET RESPONSIVE
+        ===================================== */
+
+        @media (max-width: 1024px) {
+
+            .ps-product-grid {
+
+                grid-template-columns:
+                    repeat(3, minmax(0, 1fr));
+
+                gap: 18px;
+
+            }
+
+        }
+
+        /* =====================================
+           MOBILE RESPONSIVE
+
+           Original style.css handles navbar.
+        ===================================== */
+
+        @media (max-width: 768px) {
+
+            .ps-heading {
+
+                padding: 12px 10px;
+
+            }
+
+            .ps-heading-frame {
+
+                padding: 25px 10px;
+
+            }
+
+            .ps-heading-eyebrow {
+
+                font-size: 9px;
+                letter-spacing: 3px;
+
+            }
+
+            .ps-crown {
+
+                font-size: 25px;
+
+            }
+
+            .ps-heading h1 {
+
+                font-size: 43px;
+
+            }
+
+            .ps-heading p {
+
+                font-size: 11px;
+
+            }
+
+            .ps-heading-tagline {
+
+                font-size: 8px;
+                letter-spacing: 2px;
+
+            }
+
+            .ps-offer-item {
+
+                font-size: 10px;
+                letter-spacing: 1px;
+                padding: 0 22px;
+
+            }
+
+            .ps-breadcrumb {
+
+                padding: 17px 4%;
+                font-size: 10px;
+
+            }
+
+            .ps-products-section {
+
+                padding: 15px 3% 40px;
+
+            }
+
+            .ps-section-heading {
+
+                margin-bottom: 25px;
+
+            }
+
+            .ps-section-heading h2 {
+
+                font-size: 36px;
+
+            }
+
+            .ps-section-heading p {
+
+                font-size: 11px;
+
+            }
+
+            .ps-product-toolbar {
+
+                font-size: 11px;
+                margin-bottom: 15px;
+
+            }
+
+            .ps-product-grid {
+
+                grid-template-columns:
+                    repeat(2, minmax(0, 1fr));
+
+                gap: 12px;
+
+            }
+
+            .ps-product-card {
+
+                border-radius: 9px;
+
+            }
+
+            .ps-product-details {
+
+                padding: 12px 9px;
+
+            }
+
+            .ps-product-code {
+
+                font-size: 9px;
+
+            }
+
+            .ps-product-name {
+
+                font-size: 19px;
+
+            }
+
+            .ps-current-price {
+
+                font-size: 16px;
+
+            }
+
+            .ps-old-price {
+
+                font-size: 11px;
+
+            }
+
+            .ps-sale-badge {
+
+                top: 8px;
+                left: 6px;
+                padding: 5px 7px;
+                font-size: 9px;
+
+            }
+
+            .ps-discount-badge {
+
+                top: 8px;
+                right: 6px;
+                padding: 5px 7px;
+                font-size: 9px;
+
+            }
+
+            .ps-buy-button {
+
+                padding: 11px 3px;
+                font-size: 10px;
+                gap: 5px;
+
+            }
+
+            .ps-buy-button i {
+
+                font-size: 15px;
+
+            }
+
+            .ps-assistance h2 {
+
+                font-size: 32px;
+
+            }
+
+            .ps-floating-whatsapp {
+
+                width: 48px;
+                height: 48px;
+                bottom: 14px;
+                right: 14px;
+                font-size: 26px;
+
+            }
+
+            .ps-modal-title {
+
+                font-size: 11px;
+
+            }
+
+            .ps-modal-controls {
+
+                gap: 5px;
+
+            }
+
+            .ps-modal-controls button {
+
+                min-width: 30px;
+                padding: 0 6px;
+                font-size: 13px;
+
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .ps-offer-track {
+
+                animation: none;
+
+            }
+
+            .ps-product-card {
+
+                transition: none;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body class="ps-page">
+
+    <!-- ORIGINAL ANNOUNCEMENT BAR -->
+
+    <div class="announcement">
+
+        Timeless Fashion ✦ Beautifully You
+
+    </div>
+
+    <!-- =====================================
+         ORIGINAL HOMEPAGE NAVIGATION
+    ====================================== -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <button type="button"
+                    class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <!-- BRAND LOGO -->
+
+            <a href="./index.html" class="brand">
+
+                <h1>NEW LOOK</h1>
+
+                <span>SUITS &amp; SAREES</span>
+
+            </a>
+
+            <!-- NAVIGATION LINKS -->
+
+            <nav class="nav-links" id="navLinks">
+
+                <a href="./index.html">
+                    Home
+                </a>
+
+                <a href="./index.html#collections">
+                    Collections
+                </a>
+
+                <a href="./bridal.html">
+                    Bridal Wear
+                </a>
+
+                <a href="./index.html#about">
+                    About Us
+                </a>
+
+                <a href="./index.html#contact">
+                    Contact Us
+                </a>
+
+            </nav>
+
+            <!-- SHOPPING ICON -->
+
+            <div class="nav-icons">
+
+                <a href="./index.html#collections"
+                   aria-label="Browse collections">
+
+                    <i class="fa-solid fa-bag-shopping"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- MOBILE MENU OVERLAY -->
+
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <main>
+
+        <!-- =================================
+             ROYAL LANDING PAGE
+        ================================== -->
+
+        <section class="ps-heading">
+
+            <div class="ps-heading-frame">
+
+                <span class="ps-heading-eyebrow">
+
+                    The Royal Collection
+
+                </span>
+
+                <div class="ps-crown">
+
+                    <i class="fa-solid fa-crown"></i>
+
+                </div>
+
+                <h1>
+
+                    Pakistani <em>Suits</em>
+
+                </h1>
+
+                <div class="ps-divider">
+
+                    <i class="fa-solid fa-diamond"></i>
+
+                </div>
+
+                <p>
+
+                    Discover timeless elegance,
+                    exquisite embroidery and luxurious
+                    Pakistani fashion.
+
+                </p>
+
+                <span class="ps-heading-tagline">
+
+                    Elegant • Luxurious • Timeless
+
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             ANIMATED 40% DISCOUNT BANNER
+        ================================== -->
+
+        <section class="ps-offer-banner"
+                 id="psOfferBanner"
+                 aria-label="Collection offers">
+
+            <div class="ps-offer-track"
+                 id="psOfferTrack">
+
+                <!-- Offer text generated by JavaScript -->
+
+            </div>
+
+            <button class="ps-offer-pause"
+                    id="psOfferPause"
+                    type="button"
+                    aria-label="Pause offer animation"
+                    aria-pressed="false">
+
+                <i class="fa-solid fa-pause"></i>
+
+            </button>
+
+        </section>
+
+        <!-- BREADCRUMB -->
+
+        <div class="ps-breadcrumb">
+
+            <a href="./index.html">
+                Home
+            </a>
+
+            <i class="fa-solid fa-angle-right"></i>
+
+            <a href="./index.html#collections">
+                Collections
+            </a>
+
+            <i class="fa-solid fa-angle-right"></i>
+
+            <span>
+                Pakistani Suits
+            </span>
+
+        </div>
+
+        <!-- =================================
+             PRODUCT COLLECTION
+        ================================== -->
+
+        <section class="ps-products-section"
+                 id="products">
+
+            <div class="ps-section-heading">
+
+                <span class="ps-eyebrow">
+
+                    Exclusively For You
+
+                </span>
+
+                <h2>
+
+                    The Pakistani Luxury Edit
+
+                </h2>
+
+                <div class="ps-divider">
+
+                    <i class="fa-solid fa-diamond"></i>
+
+                </div>
+
+                <p>
+
+                    Graceful silhouettes,
+                    intricate embroidery
+                    and effortless sophistication.
+
+                </p>
+
+            </div>
+
+            <div class="ps-product-toolbar">
+
+                <span id="psProductCount">
+
+                    Showing 20 Products
+
+                </span>
+
+                <strong>
+
+                    Exclusive Collection
+
+                </strong>
+
+            </div>
+
+            <div class="ps-product-grid"
+                 id="psProductGrid">
+
+                <!--
+                    ALL 20 PRODUCT CARDS
+                    GENERATED BY JAVASCRIPT.
+                -->
+
+            </div>
+
+        </section>
+
+        <!-- CUSTOMER ASSISTANCE -->
+
+        <section class="ps-assistance">
+
+            <i class="fa-solid fa-crown"></i>
+
+            <h2>
+
+                Find Your Perfect Elegant Look
+
+            </h2>
+
+            <p>
+
+                Need help choosing your Pakistani suit?
+                Connect with us for personalised assistance,
+                product availability and order enquiries.
+
+            </p>
+
+            <a href="#"
+               class="ps-assistance-button whatsapp-contact"
+               id="psAssistanceWhatsApp">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                Chat With Us
+
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="ps-footer">
+
+        <h2>
+
+            NEW LOOK
+
+        </h2>
+
+        <span class="ps-footer-subtitle">
+
+            SUITS &amp; SAREES
+
+        </span>
+
+        <div class="ps-footer-links">
+
+            <a href="./index.html">
+                Home
+            </a>
+
+            <a href="./index.html#collections">
+                Collections
+            </a>
+
+            <a href="./bridal.html">
+                Bridal Wear
+            </a>
+
+            <a href="./index.html#about">
+                About Us
+            </a>
+
+            <a href="./index.html#contact">
+                Contact Us
+            </a>
+
+        </div>
+
+        <div class="ps-social-links">
+
+            <a href="https://www.instagram.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Instagram">
+
+                <i class="fa-brands fa-instagram"></i>
+
+            </a>
+
+            <a href="#"
+               id="psFooterWhatsApp"
+               class="whatsapp-contact"
+               aria-label="WhatsApp">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+            </a>
+
+        </div>
+
+        <div class="ps-copyright">
+
+            &copy; <span id="psYear"></span>
+
+            New Look Suits &amp; Sarees.
+            All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+
+    <a href="#"
+       class="ps-floating-whatsapp whatsapp-contact"
+       id="psFloatingWhatsApp"
+       aria-label="Chat on WhatsApp">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+    <!-- =====================================
+         FULLSCREEN IMAGE PREVIEW
+    ====================================== -->
+
+    <dialog class="ps-image-modal"
+            id="psImageModal"
+            aria-labelledby="psModalTitle">
+
+        <div class="ps-modal-toolbar">
+
+            <span class="ps-modal-title"
+                  id="psModalTitle">
+
+                Product Preview
+
+            </span>
+
+            <div class="ps-modal-controls">
+
+                <button type="button"
+                        id="psZoomOut"
+                        aria-label="Zoom out">
+
+                    −
+
+                </button>
+
+                <button type="button"
+                        id="psZoomIn"
+                        aria-label="Zoom in">
+
+                    +
+
+                </button>
+
+                <button type="button"
+                        id="psResetZoom">
+
+                    Reset
+
+                </button>
+
+                <button type="button"
+                        id="psCloseModal"
+                        aria-label="Close image preview">
+
+                    <i class="fa-solid fa-xmark"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="ps-modal-image-area"
+             id="psModalImageArea">
+
+            <img id="psModalImage"
+                 alt="Product preview"
+                 draggable="false">
+
+        </div>
+
+        <div class="ps-zoom-instruction">
+
+            Pinch or scroll to zoom • Drag to move
+
+        </div>
+
+    </dialog>
+
+    <!-- =====================================
+         PAKISTANI SUITS JAVASCRIPT
+
+         Original script.js controls navbar.
+    ====================================== -->
+
+    <script>
+
+        (() => {
+
+            "use strict";
+
+            /* =================================
+               WHATSAPP NUMBER
+            ================================== */
+
+            const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+
+            /* =================================
+               DISCOUNT SETTINGS
+            ================================== */
+
+            const DISCOUNT = 40;
+
+            const SALE_OFFER =
+                "FLAT 40% OFF ON PAKISTANI SUITS COLLECTION";
+
+            /* =================================
+               ALL 20 PRODUCTS
+
+               Change names and prices later
+               according to your actual stock.
+            ================================== */
+
+            const products = [
+
+                {
+                    id: 1,
+                    code: "NL-PS001",
+                    name: "Pakistani Suit 01",
+                    oldPrice: 5000,
+                    image: "ps1-1.jpg"
+                },
+
+                {
+                    id: 2,
+                    code: "NL-PS002",
+                    name: "Pakistani Suit 02",
+                    oldPrice: 6000,
+                    image: "ps2-1.jpg"
+                },
+
+                {
+                    id: 3,
+                    code: "NL-PS003",
+                    name: "Pakistani Suit 03",
+                    oldPrice: 7500,
+                    image: "ps3-1.jpg"
+                },
+
+                {
+                    id: 4,
+                    code: "NL-PS004",
+                    name: "Pakistani Suit 04",
+                    oldPrice: 4500,
+                    image: "ps4-1.jpg"
+                },
+
+                {
+                    id: 5,
+                    code: "NL-PS005",
+                    name: "Pakistani Suit 05",
+                    oldPrice: 8000,
+                    image: "ps5-1.jpg"
+                },
+
+                {
+                    id: 6,
+                    code: "NL-PS006",
+                    name: "Pakistani Suit 06",
+                    oldPrice: 5500,
+                    image: "ps6-1.jpg"
+                },
+
+                {
+                    id: 7,
+                    code: "NL-PS007",
+                    name: "Pakistani Suit 07",
+                    oldPrice: 6500,
+                    image: "ps7-1.jpg"
+                },
+
+                {
+                    id: 8,
+                    code: "NL-PS008",
+                    name: "Pakistani Suit 08",
+                    oldPrice: 9000,
+                    image: "ps8-1.jpg"
+                },
+
+                {
+                    id: 9,
+                    code: "NL-PS009",
+                    name: "Pakistani Suit 09",
+                    oldPrice: 10000,
+                    image: "ps9-1.jpg"
+                },
+
+                {
+                    id: 10,
+                    code: "NL-PS010",
+                    name: "Pakistani Suit 10",
+                    oldPrice: 7000,
+                    image: "ps10-1.jpg"
+                },
+
+                {
+                    id: 11,
+                    code: "NL-PS011",
+                    name: "Pakistani Suit 11",
+                    oldPrice: 8500,
+                    image: "ps11-1.jpg"
+                },
+
+                {
+                    id: 12,
+                    code: "NL-PS012",
+                    name: "Pakistani Suit 12",
+                    oldPrice: 4000,
+                    image: "ps12-1.jpg"
+                },
+
+                {
+                    id: 13,
+                    code: "NL-PS013",
+                    name: "Pakistani Suit 13",
+                    oldPrice: 12000,
+                    image: "ps13-1.jpg"
+                },
+
+                {
+                    id: 14,
+                    code: "NL-PS014",
+                    name: "Pakistani Suit 14",
+                    oldPrice: 9500,
+                    image: "ps14-1.jpg"
+                },
+
+                {
+                    id: 15,
+                    code: "NL-PS015",
+                    name: "Pakistani Suit 15",
+                    oldPrice: 11000,
+                    image: "ps15-1.jpg"
+                },
+
+                {
+                    id: 16,
+                    code: "NL-PS016",
+                    name: "Pakistani Suit 16",
+                    oldPrice: 6000,
+                    image: "ps16-1.jpg"
+                },
+
+                {
+                    id: 17,
+                    code: "NL-PS017",
+                    name: "Pakistani Suit 17",
+                    oldPrice: 12500,
+                    image: "ps17-1.jpg"
+                },
+
+                {
+                    id: 18,
+                    code: "NL-PS018",
+                    name: "Pakistani Suit 18",
+                    oldPrice: 7500,
+                    image: "ps18-1.jpg"
+                },
+
+                {
+                    id: 19,
+                    code: "NL-PS019",
+                    name: "Pakistani Suit 19",
+                    oldPrice: 15000,
+                    image: "ps19-1.jpg"
+                },
+
+                {
+                    id: 20,
+                    code: "NL-PS020",
+                    name: "Pakistani Suit 20",
+                    oldPrice: 10000,
+                    image: "ps20-1.jpg"
+                }
+
+            ];
+
+            /* =================================
+               FORMAT PRICE
+            ================================== */
+
+            function formatPrice(price) {
+
+                return "₹" +
+                    price.toLocaleString("en-IN");
+
+            }
+
+            /* =================================
+               CREATE WHATSAPP LINK
+            ================================== */
+
+            function whatsappLink(message) {
+
+                return "https://wa.me/" +
+                    WHATSAPP_NUMBER +
+                    "?text=" +
+                    encodeURIComponent(message);
+
+            }
+
+            /* =================================
+               FULLSCREEN IMAGE ZOOM
+            ================================== */
+
+            const imageModal =
+                document.getElementById("psImageModal");
+
+            const modalImage =
+                document.getElementById("psModalImage");
+
+            const modalImageArea =
+                document.getElementById("psModalImageArea");
+
+            const modalTitle =
+                document.getElementById("psModalTitle");
+
+            let scale = 1;
+
+            let positionX = 0;
+
+            let positionY = 0;
+
+            let lastX = 0;
+
+            let lastY = 0;
+
+            let previousDistance = 0;
+
+            let previousOverflow = "";
+
+            let previousFocus = null;
+
+            const pointers = new Map();
+
+            function updateTransform() {
+
+                modalImage.style.transform =
+                    `translate(${positionX}px, ${positionY}px)
+                     scale(${scale})`;
+
+            }
+
+            function resetImage() {
+
+                scale = 1;
+
+                positionX = 0;
+
+                positionY = 0;
+
+                updateTransform();
+
+            }
+
+            function changeZoom(amount) {
+
+                scale = Math.max(
+                    1,
+                    Math.min(4, scale + amount)
+                );
+
+                if (scale === 1) {
+
+                    positionX = 0;
+
+                    positionY = 0;
+
+                }
+
+                updateTransform();
+
+            }
+
+            function openImage(src, title) {
+
+                if (imageModal.open) {
+
+                    return;
+
+                }
+
+                previousFocus =
+                    document.activeElement;
+
+                previousOverflow =
+                    document.body.style.overflow;
+
+                modalImage.src = src;
+
+                modalImage.alt = title;
+
+                modalTitle.textContent = title;
+
+                resetImage();
+
+                imageModal.showModal();
+
+                document.body.style.overflow =
+                    "hidden";
+
+            }
+
+            function closeImage() {
+
+                imageModal.close();
+
+            }
+
+            imageModal.addEventListener(
+                "close",
+                function() {
+
+                    document.body.style.overflow =
+                        previousOverflow;
+
+                    pointers.clear();
+
+                    previousDistance = 0;
+
+                    resetImage();
+
+                    if (previousFocus) {
+
+                        previousFocus.focus();
+
+                    }
+
+                }
+            );
+
+            document.getElementById("psCloseModal")
+                .addEventListener("click", closeImage);
+
+            document.getElementById("psZoomIn")
+                .addEventListener("click", function() {
+
+                    changeZoom(0.5);
+
+                });
+
+            document.getElementById("psZoomOut")
+                .addEventListener("click", function() {
+
+                    changeZoom(-0.5);
+
+                });
+
+            document.getElementById("psResetZoom")
+                .addEventListener("click", resetImage);
+
+            /* MOUSE WHEEL ZOOM */
+
+            modalImageArea.addEventListener(
+                "wheel",
+                function(event) {
+
+                    event.preventDefault();
+
+                    changeZoom(
+                        event.deltaY < 0
+                            ? 0.25
+                            : -0.25
+                    );
+
+                },
+                { passive: false }
+            );
+
+            /* DOUBLE CLICK ZOOM */
+
+            modalImageArea.addEventListener(
+                "dblclick",
+                function() {
+
+                    if (scale > 1) {
+
+                        resetImage();
+
+                    } else {
+
+                        changeZoom(1);
+
+                    }
+
+                }
+            );
+
+            /* TOUCH PINCH AND DRAG */
+
+            modalImageArea.addEventListener(
+                "pointerdown",
+                function(event) {
+
+                    pointers.set(event.pointerId, {
+
+                        x: event.clientX,
+
+                        y: event.clientY
+
+                    });
+
+                    modalImageArea.setPointerCapture(
+                        event.pointerId
+                    );
+
+                    lastX = event.clientX;
+
+                    lastY = event.clientY;
+
+                    previousDistance = 0;
+
+                }
+            );
+
+            modalImageArea.addEventListener(
+                "pointermove",
+                function(event) {
+
+                    if (!pointers.has(event.pointerId)) {
+
+                        return;
+
+                    }
+
+                    pointers.set(event.pointerId, {
+
+                        x: event.clientX,
+
+                        y: event.clientY
+
+                    });
+
+                    if (pointers.size === 2) {
+
+                        const points =
+                            Array.from(pointers.values());
+
+                        const distance = Math.hypot(
+
+                            points[0].x - points[1].x,
+
+                            points[0].y - points[1].y
+
+                        );
+
+                        if (previousDistance > 0) {
+
+                            scale = Math.max(
+
+                                1,
+
+                                Math.min(
+                                    4,
+                                    scale *
+                                    distance /
+                                    previousDistance
+                                )
+
+                            );
+
+                            if (scale === 1) {
+
+                                positionX = 0;
+
+                                positionY = 0;
+
+                            }
+
+                            updateTransform();
+
+                        }
+
+                        previousDistance = distance;
+
+                    } else if (
+
+                        pointers.size === 1 &&
+                        scale > 1
+
+                    ) {
+
+                        positionX +=
+                            event.clientX - lastX;
+
+                        positionY +=
+                            event.clientY - lastY;
+
+                        updateTransform();
+
+                    }
+
+                    lastX = event.clientX;
+
+                    lastY = event.clientY;
+
+                }
+            );
+
+            function endPointer(event) {
+
+                pointers.delete(event.pointerId);
+
+                previousDistance = 0;
+
+                if (pointers.size === 1) {
+
+                    const point =
+                        Array.from(pointers.values())[0];
+
+                    lastX = point.x;
+
+                    lastY = point.y;
+
+                }
+
+            }
+
+            modalImageArea.addEventListener(
+                "pointerup",
+                endPointer
+            );
+
+            modalImageArea.addEventListener(
+                "pointercancel",
+                endPointer
+            );
+
+            /* =================================
+               GENERATE ALL 20 PRODUCT CARDS
+            ================================== */
+
+            const productGrid =
+                document.getElementById("psProductGrid");
+
+            products.forEach(product => {
+
+                const salePrice = Math.round(
+
+                    product.oldPrice *
+                    (100 - DISCOUNT) / 100
+
+                );
+
+                const imagePath =
+                    "./images/pakistani-suits/" +
+                    product.image;
+
+                const message =
+
+                    "Hello New Look Suits & Sarees!\n\n" +
+
+                    "I am interested in this product.\n\n" +
+
+                    "Collection: Pakistani Suits\n" +
+
+                    "Product: " + product.name + "\n" +
+
+                    "Product Code: " + product.code + "\n" +
+
+                    "Price: " + formatPrice(salePrice) + "\n\n" +
+
+                    "Please confirm availability.";
+
+                const card =
+                    document.createElement("article");
+
+                card.className = "ps-product-card";
+
+                card.innerHTML = `
+
+                    <div class="ps-product-image">
+
+                        <span class="ps-sale-badge">
+
+                            SALE
+
+                        </span>
+
+                        <span class="ps-discount-badge">
+
+                            ${DISCOUNT}% OFF
+
+                        </span>
+
+                        <button class="ps-zoom-button"
+                                type="button"
+                                aria-label="Preview product">
+
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="ps-product-details">
+
+                        <span class="ps-product-code">
+
+                            ${product.code}
+
+                        </span>
+
+                        <h3 class="ps-product-name">
+
+                            ${product.name}
+
+                        </h3>
+
+                        <div class="ps-price-row">
+
+                            <span class="ps-current-price">
+
+                                ${formatPrice(salePrice)}
+
+                            </span>
+
+                            <span class="ps-old-price">
+
+                                ${formatPrice(product.oldPrice)}
+
+                            </span>
+
+                        </div>
+
+                        <a class="ps-buy-button whatsapp-contact"
+                           href="${whatsappLink(message)}"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <i class="fa-brands fa-whatsapp"></i>
+
+                            Buy via WhatsApp
+
+                        </a>
+
+                    </div>
+
+                `;
+
+                productGrid.appendChild(card);
+
+                const imageArea =
+                    card.querySelector(".ps-product-image");
+
+                const zoomButton =
+                    card.querySelector(".ps-zoom-button");
+
+                /* =============================
+                   LOAD PHOTO ONLY IF IT EXISTS
+                ============================== */
+
+                const imageCheck = new Image();
+
+                imageCheck.onload = function() {
+
+                    imageArea.style.backgroundImage =
+                        `url("${imagePath}")`;
+
+                    imageArea.classList.add("has-image");
+
+                    imageArea.addEventListener(
+                        "click",
+                        function() {
+
+                            openImage(
+                                imagePath,
+                                product.name
+                            );
+
+                        }
+                    );
+
+                    zoomButton.addEventListener(
+                        "click",
+                        function(event) {
+
+                            event.stopPropagation();
+
+                            openImage(
+                                imagePath,
+                                product.name
+                            );
+
+                        }
+                    );
+
+                };
+
+                imageCheck.onerror = function() {
+
+                    imageArea.style.backgroundImage =
+                        "none";
+
+                };
+
+                imageCheck.src = imagePath;
+
+            });
+
+            document.getElementById("psProductCount")
+                .textContent =
+                "Showing " +
+                products.length +
+                " Products";
+
+            /* =================================
+               ANIMATED 40% DISCOUNT BANNER
+            ================================== */
+
+            const offerBanner =
+                document.getElementById("psOfferBanner");
+
+            const offerTrack =
+                document.getElementById("psOfferTrack");
+
+            const offerPause =
+                document.getElementById("psOfferPause");
+
+            const offerMessages = [
+
+                SALE_OFFER,
+
+                "EXCLUSIVE ROYAL COLLECTION",
+
+                SALE_OFFER
+
+            ];
+
+            function createOfferGroup(hidden) {
+
+                const group =
+                    document.createElement("div");
+
+                group.className = "ps-offer-group";
+
+                if (hidden) {
+
+                    group.setAttribute(
+                        "aria-hidden",
+                        "true"
+                    );
+
+                }
+
+                offerMessages.forEach(message => {
+
+                    const item =
+                        document.createElement("span");
+
+                    item.className = "ps-offer-item";
+
+                    item.innerHTML =
+
+                        '<i class="fa-solid fa-diamond"></i>';
+
+                    item.appendChild(
+                        document.createTextNode(message)
+                    );
+
+                    group.appendChild(item);
+
+                });
+
+                return group;
+
+            }
+
+            offerTrack.appendChild(
+                createOfferGroup(false)
+            );
+
+            offerTrack.appendChild(
+                createOfferGroup(true)
+            );
+
+            offerPause.addEventListener(
+                "click",
+                function() {
+
+                    const paused =
+                        offerBanner.classList.toggle(
+                            "paused"
+                        );
+
+                    offerPause.innerHTML = paused
+
+                        ? '<i class="fa-solid fa-play"></i>'
+
+                        : '<i class="fa-solid fa-pause"></i>';
+
+                    offerPause.setAttribute(
+
+                        "aria-label",
+
+                        paused
+                            ? "Play offer animation"
+                            : "Pause offer animation"
+
+                    );
+
+                    offerPause.setAttribute(
+
+                        "aria-pressed",
+
+                        String(paused)
+
+                    );
+
+                }
+            );
+
+            /* =================================
+               GENERAL WHATSAPP BUTTONS
+            ================================== */
+
+            const generalMessage =
+
+                "Hello New Look Suits & Sarees! " +
+
+                "I would like to know more about your " +
+
+                "Pakistani Suits collection.";
+
+            [
+
+                "psAssistanceWhatsApp",
+
+                "psFooterWhatsApp",
+
+                "psFloatingWhatsApp"
+
+            ].forEach(id => {
+
+                const link =
+                    document.getElementById(id);
+
+                link.href =
+                    whatsappLink(generalMessage);
+
+                link.target = "_blank";
+
+                link.rel = "noopener noreferrer";
+
+            });
+
+            /* =================================
+               AUTOMATIC COPYRIGHT YEAR
+            ================================== */
+
+            document.getElementById("psYear")
+                .textContent =
+                new Date().getFullYear();
+
+        })();
+
+    </script>
+
+</body>
+
+</html>

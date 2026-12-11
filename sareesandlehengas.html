@@ -1,0 +1,2150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#651f36">
+
+    <title>Sarees & Lehengas | New Look Suits & Sarees</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Jost:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- ORIGINAL HOMEPAGE CSS AND JAVASCRIPT -->
+
+    <link rel="stylesheet" href="./style.css">
+
+    <script src="./script.js" defer></script>
+
+    <style>
+
+        /* =====================================
+           SAREES AND LEHENGAS PAGE COLOURS
+        ===================================== */
+
+        .sl-page {
+            --sl-wine: #651f36;
+            --sl-dark-wine: #451124;
+            --sl-gold: #b79560;
+            --sl-light-gold: #efd3a4;
+            --sl-ivory: #f9f5ee;
+            --sl-white: #ffffff;
+            --sl-text: #292222;
+            --sl-muted: #80736e;
+            --sl-whatsapp: #198754;
+
+            background: var(--sl-ivory);
+            color: var(--sl-text);
+            font-family: 'Jost', sans-serif;
+        }
+
+        /* =====================================
+           ROYAL LANDING PAGE BACKGROUND
+        ===================================== */
+
+        .sl-heading {
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+            padding: 20px;
+
+            background:
+                radial-gradient(
+                    ellipse at top,
+                    #873d52,
+                    transparent 75%
+                ),
+                var(--sl-dark-wine);
+
+            color: var(--sl-light-gold);
+        }
+
+        .sl-heading::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+
+            background-image:
+                repeating-linear-gradient(
+                    45deg,
+                    transparent 0,
+                    transparent 32px,
+                    #b7956010 32px,
+                    #b7956010 33px
+                );
+
+            pointer-events: none;
+        }
+
+        .sl-heading-frame {
+            position: relative;
+            padding: 35px 20px;
+            border: 1px solid #b7956099;
+            outline: 1px solid #b7956044;
+            outline-offset: -7px;
+        }
+
+        .sl-heading-eyebrow {
+            font-size: 11px;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            color: var(--sl-light-gold);
+        }
+
+        .sl-crown {
+            color: var(--sl-gold);
+            font-size: 30px;
+            margin: 15px 0 8px;
+        }
+
+        .sl-heading h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(45px, 7vw, 100px);
+            font-weight: 500;
+            line-height: 1.1;
+            color: #fff1d7;
+        }
+
+        .sl-heading h1 em {
+            font-weight: 400;
+            color: #e7c58d;
+        }
+
+        .sl-divider {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            margin: 17px auto;
+            color: var(--sl-gold);
+        }
+
+        .sl-divider::before,
+        .sl-divider::after {
+            content: "";
+            height: 1px;
+            width: 65px;
+            background: var(--sl-gold);
+        }
+
+        .sl-divider i {
+            font-size: 9px;
+        }
+
+        .sl-heading p {
+            font-size: 13px;
+            line-height: 1.8;
+            color: #f0dfcc;
+        }
+
+        .sl-heading-tagline {
+            display: block;
+            margin-top: 17px;
+            font-size: 10px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        /* =====================================
+           ANIMATED 60% DISCOUNT BANNER
+        ===================================== */
+
+        .sl-offer-banner {
+            position: relative;
+            overflow: hidden;
+            padding: 14px 0;
+
+            background: linear-gradient(
+                90deg,
+                #b79560,
+                #efd3a4,
+                #b79560
+            );
+
+            border-top: 1px solid #a7834b;
+            border-bottom: 1px solid #a7834b;
+        }
+
+        .sl-offer-track {
+            display: flex;
+            width: max-content;
+            animation: slOfferScroll 20s linear infinite;
+        }
+
+        .sl-offer-group {
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .sl-offer-item {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 0 35px;
+            white-space: nowrap;
+            color: var(--sl-dark-wine);
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .sl-offer-item i {
+            font-size: 10px;
+        }
+
+        @keyframes slOfferScroll {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        .sl-offer-banner:hover .sl-offer-track,
+        .sl-offer-banner.paused .sl-offer-track {
+            animation-play-state: paused;
+        }
+
+        .sl-offer-pause {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: 0;
+            width: 42px;
+            border: none;
+            border-left: 1px solid var(--sl-gold);
+            background: #e7cc9e;
+            color: var(--sl-dark-wine);
+            cursor: pointer;
+        }
+
+        /* =====================================
+           BREADCRUMB
+        ===================================== */
+
+        .sl-breadcrumb {
+            max-width: 1500px;
+            margin: auto;
+            padding: 20px 5%;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+            color: var(--sl-muted);
+            font-size: 12px;
+        }
+
+        .sl-breadcrumb a {
+            color: var(--sl-wine);
+            text-decoration: none;
+        }
+
+        .sl-breadcrumb i {
+            font-size: 9px;
+            color: var(--sl-gold);
+        }
+
+        /* =====================================
+           COLLECTION SECTION
+        ===================================== */
+
+        .sl-products-section {
+            max-width: 1500px;
+            margin: auto;
+            padding: 20px 4% 60px;
+        }
+
+        .sl-section-heading {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .sl-eyebrow {
+            font-size: 11px;
+            color: var(--sl-gold);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .sl-section-heading h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(35px, 5vw, 60px);
+            font-weight: 600;
+            color: var(--sl-wine);
+            margin-top: 8px;
+        }
+
+        .sl-section-heading p {
+            font-size: 13px;
+            line-height: 1.8;
+            color: var(--sl-muted);
+        }
+
+        .sl-product-toolbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 16px;
+            margin-bottom: 22px;
+            border-bottom: 1px solid #b7956040;
+            font-size: 13px;
+            color: var(--sl-muted);
+        }
+
+        .sl-product-toolbar strong {
+            color: var(--sl-wine);
+            font-weight: 500;
+        }
+
+        /* =====================================
+           ALL 20 PRODUCT CARDS
+        ===================================== */
+
+        .sl-product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 24px;
+        }
+
+        .sl-product-card {
+            min-width: 0;
+            overflow: hidden;
+            background: var(--sl-white);
+            border: 1px solid #b7956040;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px #4511240a;
+
+            transition:
+                transform 0.35s,
+                box-shadow 0.35s;
+        }
+
+        .sl-product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px #4511241a;
+        }
+
+        /* =====================================
+           PRODUCT IMAGE AREA
+
+           All 20 cards remain visible without
+           product photos.
+        ===================================== */
+
+        .sl-product-image {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 2 / 3;
+            overflow: hidden;
+            background-color: #eee6dc;
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        .sl-product-image.has-image {
+            cursor: zoom-in;
+        }
+
+        /* =====================================
+           SALE AND 60% DISCOUNT BADGES
+        ===================================== */
+
+        .sl-sale-badge {
+            position: absolute;
+            top: 12px;
+            left: 10px;
+            padding: 6px 11px;
+            background: var(--sl-wine);
+            color: var(--sl-white);
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 1px;
+            border-radius: 3px;
+        }
+
+        .sl-discount-badge {
+            position: absolute;
+            top: 12px;
+            right: 10px;
+            padding: 6px 10px;
+            background: var(--sl-light-gold);
+            color: var(--sl-dark-wine);
+            font-size: 11px;
+            font-weight: 700;
+            border-radius: 3px;
+        }
+
+        .sl-zoom-button {
+            display: none;
+            position: absolute;
+            bottom: 12px;
+            right: 12px;
+            width: 35px;
+            height: 35px;
+            place-items: center;
+            border-radius: 50%;
+            border: none;
+            background: #ffffffeb;
+            color: var(--sl-wine);
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .has-image .sl-zoom-button {
+            display: grid;
+        }
+
+        /* =====================================
+           PRODUCT DETAILS
+        ===================================== */
+
+        .sl-product-details {
+            padding: 17px 14px;
+        }
+
+        .sl-product-code {
+            display: block;
+            color: var(--sl-muted);
+            font-size: 10px;
+            letter-spacing: 1.5px;
+        }
+
+        .sl-product-name {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 23px;
+            line-height: 1.2;
+            font-weight: 700;
+            color: var(--sl-wine);
+            margin: 7px 0 12px;
+        }
+
+        .sl-price-row {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 9px;
+            margin-bottom: 15px;
+        }
+
+        .sl-current-price {
+            color: var(--sl-wine);
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .sl-old-price {
+            color: var(--sl-muted);
+            font-size: 13px;
+            text-decoration: line-through;
+        }
+
+        /* =====================================
+           BUY VIA WHATSAPP BUTTON
+        ===================================== */
+
+        .sl-buy-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 12px 6px;
+            border-radius: 6px;
+            background: var(--sl-whatsapp);
+            color: white;
+            font-size: 12px;
+            font-weight: 500;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .sl-buy-button:hover {
+            background: #116b41;
+            color: white;
+        }
+
+        .sl-buy-button i {
+            font-size: 18px;
+        }
+
+        /* =====================================
+           CUSTOMER ASSISTANCE
+        ===================================== */
+
+        .sl-assistance {
+            background: #eee4d6;
+            text-align: center;
+            padding: 45px 20px;
+            border-top: 1px solid #b7956040;
+        }
+
+        .sl-assistance > i {
+            color: var(--sl-gold);
+            font-size: 27px;
+            margin-bottom: 12px;
+        }
+
+        .sl-assistance h2 {
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--sl-wine);
+            font-size: 40px;
+            font-weight: 600;
+        }
+
+        .sl-assistance p {
+            max-width: 550px;
+            margin: 12px auto 22px;
+            color: var(--sl-muted);
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .sl-assistance-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 13px 26px;
+            background: var(--sl-whatsapp);
+            color: white;
+            border-radius: 5px;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .sl-assistance-button i {
+            font-size: 21px;
+        }
+
+        /* =====================================
+           FOOTER
+        ===================================== */
+
+        .sl-footer {
+            background: var(--sl-dark-wine);
+            color: var(--sl-light-gold);
+            text-align: center;
+            padding: 40px 15px 25px;
+        }
+
+        .sl-footer h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 36px;
+            letter-spacing: 4px;
+        }
+
+        .sl-footer-subtitle {
+            font-size: 10px;
+            letter-spacing: 4px;
+        }
+
+        .sl-footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 24px;
+            margin: 25px 0;
+            font-size: 13px;
+        }
+
+        .sl-footer-links a {
+            color: var(--sl-light-gold);
+            text-decoration: none;
+        }
+
+        .sl-social-links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            font-size: 23px;
+            margin-bottom: 25px;
+        }
+
+        .sl-social-links a {
+            color: var(--sl-light-gold);
+        }
+
+        .sl-copyright {
+            border-top: 1px solid #b7956040;
+            padding-top: 20px;
+            font-size: 11px;
+        }
+
+        /* =====================================
+           FLOATING WHATSAPP
+        ===================================== */
+
+        .sl-floating-whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 55px;
+            height: 55px;
+            display: grid;
+            place-items: center;
+            background: #25d366;
+            color: white;
+            border-radius: 50%;
+            font-size: 30px;
+            z-index: 90;
+            box-shadow: 0 5px 20px #00000030;
+            text-decoration: none;
+        }
+
+        /* =====================================
+           FULLSCREEN IMAGE PREVIEW
+        ===================================== */
+
+        .sl-image-modal {
+            position: fixed;
+            inset: 0;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            max-width: none;
+            max-height: none;
+            border: none;
+            background: #101010;
+            color: white;
+        }
+
+        .sl-image-modal[open] {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .sl-image-modal::backdrop {
+            background: #000000;
+        }
+
+        .sl-modal-toolbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 15px;
+        }
+
+        .sl-modal-title {
+            font-size: 14px;
+        }
+
+        .sl-modal-controls {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .sl-modal-controls button {
+            min-width: 36px;
+            height: 36px;
+            padding: 0 10px;
+            border: 1px solid #777;
+            border-radius: 5px;
+            background: #292929;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .sl-modal-image-area {
+            flex: 1;
+            min-height: 0;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            touch-action: none;
+        }
+
+        .sl-modal-image-area img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            transform-origin: center;
+            user-select: none;
+            -webkit-user-drag: none;
+            cursor: grab;
+        }
+
+        .sl-zoom-instruction {
+            text-align: center;
+            color: #bbbbbb;
+            font-size: 12px;
+            padding: 14px;
+        }
+
+        /* =====================================
+           TABLET RESPONSIVE
+        ===================================== */
+
+        @media (max-width: 1024px) {
+
+            .sl-product-grid {
+                grid-template-columns:
+                    repeat(3, minmax(0, 1fr));
+                gap: 18px;
+            }
+
+        }
+
+        /* =====================================
+           MOBILE RESPONSIVE
+
+           Original style.css handles navbar.
+        ===================================== */
+
+        @media (max-width: 768px) {
+
+            .sl-heading {
+                padding: 12px 10px;
+            }
+
+            .sl-heading-frame {
+                padding: 25px 10px;
+            }
+
+            .sl-heading-eyebrow {
+                font-size: 9px;
+                letter-spacing: 3px;
+            }
+
+            .sl-crown {
+                font-size: 25px;
+            }
+
+            .sl-heading h1 {
+                font-size: 43px;
+            }
+
+            .sl-heading p {
+                font-size: 11px;
+            }
+
+            .sl-heading-tagline {
+                font-size: 8px;
+                letter-spacing: 2px;
+            }
+
+            .sl-offer-item {
+                font-size: 10px;
+                letter-spacing: 1px;
+                padding: 0 22px;
+            }
+
+            .sl-breadcrumb {
+                padding: 17px 4%;
+                font-size: 10px;
+            }
+
+            .sl-products-section {
+                padding: 15px 3% 40px;
+            }
+
+            .sl-section-heading {
+                margin-bottom: 25px;
+            }
+
+            .sl-section-heading h2 {
+                font-size: 36px;
+            }
+
+            .sl-section-heading p {
+                font-size: 11px;
+            }
+
+            .sl-product-toolbar {
+                font-size: 11px;
+                margin-bottom: 15px;
+            }
+
+            .sl-product-grid {
+                grid-template-columns:
+                    repeat(2, minmax(0, 1fr));
+                gap: 12px;
+            }
+
+            .sl-product-card {
+                border-radius: 9px;
+            }
+
+            .sl-product-details {
+                padding: 12px 9px;
+            }
+
+            .sl-product-code {
+                font-size: 9px;
+            }
+
+            .sl-product-name {
+                font-size: 19px;
+            }
+
+            .sl-current-price {
+                font-size: 16px;
+            }
+
+            .sl-old-price {
+                font-size: 11px;
+            }
+
+            .sl-sale-badge {
+                top: 8px;
+                left: 6px;
+                padding: 5px 7px;
+                font-size: 9px;
+            }
+
+            .sl-discount-badge {
+                top: 8px;
+                right: 6px;
+                padding: 5px 7px;
+                font-size: 9px;
+            }
+
+            .sl-buy-button {
+                padding: 11px 3px;
+                font-size: 10px;
+                gap: 5px;
+            }
+
+            .sl-buy-button i {
+                font-size: 15px;
+            }
+
+            .sl-assistance h2 {
+                font-size: 32px;
+            }
+
+            .sl-floating-whatsapp {
+                width: 48px;
+                height: 48px;
+                bottom: 14px;
+                right: 14px;
+                font-size: 26px;
+            }
+
+            .sl-modal-title {
+                font-size: 11px;
+            }
+
+            .sl-modal-controls {
+                gap: 5px;
+            }
+
+            .sl-modal-controls button {
+                min-width: 30px;
+                padding: 0 6px;
+                font-size: 13px;
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .sl-offer-track {
+                animation: none;
+            }
+
+            .sl-product-card {
+                transition: none;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body class="sl-page">
+
+    <!-- ORIGINAL ANNOUNCEMENT BAR -->
+
+    <div class="announcement">
+
+        Timeless Fashion ✦ Beautifully You
+
+    </div>
+
+    <!-- =====================================
+         ORIGINAL HOMEPAGE NAVIGATION
+    ====================================== -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <!-- HAMBURGER MENU -->
+
+            <button type="button"
+                    class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <!-- BRAND LOGO -->
+
+            <a href="./index.html" class="brand">
+
+                <h1>NEW LOOK</h1>
+
+                <span>SUITS &amp; SAREES</span>
+
+            </a>
+
+            <!-- NAVIGATION LINKS -->
+
+            <nav class="nav-links" id="navLinks">
+
+                <a href="./index.html">
+                    Home
+                </a>
+
+                <a href="./index.html#collections">
+                    Collections
+                </a>
+
+                <a href="./bridal.html">
+                    Bridal Wear
+                </a>
+
+                <a href="./index.html#about">
+                    About Us
+                </a>
+
+                <a href="./index.html#contact">
+                    Contact Us
+                </a>
+
+            </nav>
+
+            <!-- SHOPPING ICON -->
+
+            <div class="nav-icons">
+
+                <a href="./index.html#collections"
+                   aria-label="Browse collections">
+
+                    <i class="fa-solid fa-bag-shopping"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- MOBILE MENU OVERLAY -->
+
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <main>
+
+        <!-- =================================
+             ROYAL LANDING PAGE
+        ================================== -->
+
+        <section class="sl-heading">
+
+            <div class="sl-heading-frame">
+
+                <span class="sl-heading-eyebrow">
+
+                    The Royal Collection
+
+                </span>
+
+                <div class="sl-crown">
+
+                    <i class="fa-solid fa-crown"></i>
+
+                </div>
+
+                <h1>
+
+                    Sarees <em>&amp; Lehengas</em>
+
+                </h1>
+
+                <div class="sl-divider">
+
+                    <i class="fa-solid fa-diamond"></i>
+
+                </div>
+
+                <p>
+
+                    Draped in tradition, adorned with elegance.
+                    Discover exquisite sarees and luxurious
+                    lehengas for every special occasion.
+
+                </p>
+
+                <span class="sl-heading-tagline">
+
+                    Grace • Heritage • Grandeur
+
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             ANIMATED 60% DISCOUNT BANNER
+        ================================== -->
+
+        <section class="sl-offer-banner"
+                 id="slOfferBanner"
+                 aria-label="Collection offers">
+
+            <div class="sl-offer-track"
+                 id="slOfferTrack">
+            </div>
+
+            <button class="sl-offer-pause"
+                    id="slOfferPause"
+                    type="button"
+                    aria-label="Pause offer animation"
+                    aria-pressed="false">
+
+                <i class="fa-solid fa-pause"></i>
+
+            </button>
+
+        </section>
+
+        <!-- BREADCRUMB -->
+
+        <div class="sl-breadcrumb">
+
+            <a href="./index.html">
+                Home
+            </a>
+
+            <i class="fa-solid fa-angle-right"></i>
+
+            <a href="./index.html#collections">
+                Collections
+            </a>
+
+            <i class="fa-solid fa-angle-right"></i>
+
+            <span>
+                Sarees &amp; Lehengas
+            </span>
+
+        </div>
+
+        <!-- =================================
+             PRODUCT COLLECTION
+        ================================== -->
+
+        <section class="sl-products-section"
+                 id="products">
+
+            <div class="sl-section-heading">
+
+                <span class="sl-eyebrow">
+
+                    Exclusively For You
+
+                </span>
+
+                <h2>
+
+                    The Timeless Elegance Edit
+
+                </h2>
+
+                <div class="sl-divider">
+
+                    <i class="fa-solid fa-diamond"></i>
+
+                </div>
+
+                <p>
+
+                    Exquisite drapes, beautiful craftsmanship
+                    and unforgettable elegance.
+
+                </p>
+
+            </div>
+
+            <div class="sl-product-toolbar">
+
+                <span id="slProductCount">
+
+                    Showing 20 Products
+
+                </span>
+
+                <strong>
+
+                    Exclusive Collection
+
+                </strong>
+
+            </div>
+
+            <div class="sl-product-grid"
+                 id="slProductGrid">
+
+                <!--
+                    ALL 20 PRODUCT CARDS
+                    GENERATED BY JAVASCRIPT.
+                -->
+
+            </div>
+
+        </section>
+
+        <!-- CUSTOMER ASSISTANCE -->
+
+        <section class="sl-assistance">
+
+            <i class="fa-solid fa-crown"></i>
+
+            <h2>
+
+                Find Your Perfect Elegant Look
+
+            </h2>
+
+            <p>
+
+                Need help choosing your saree or lehenga?
+                Connect with us for personalised assistance,
+                product availability and order enquiries.
+
+            </p>
+
+            <a href="#"
+               class="sl-assistance-button whatsapp-contact"
+               id="slAssistanceWhatsApp">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                Chat With Us
+
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="sl-footer">
+
+        <h2>
+
+            NEW LOOK
+
+        </h2>
+
+        <span class="sl-footer-subtitle">
+
+            SUITS &amp; SAREES
+
+        </span>
+
+        <div class="sl-footer-links">
+
+            <a href="./index.html">
+                Home
+            </a>
+
+            <a href="./index.html#collections">
+                Collections
+            </a>
+
+            <a href="./bridal.html">
+                Bridal Wear
+            </a>
+
+            <a href="./index.html#about">
+                About Us
+            </a>
+
+            <a href="./index.html#contact">
+                Contact Us
+            </a>
+
+        </div>
+
+        <div class="sl-social-links">
+
+            <a href="https://www.instagram.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Instagram">
+
+                <i class="fa-brands fa-instagram"></i>
+
+            </a>
+
+            <a href="#"
+               id="slFooterWhatsApp"
+               class="whatsapp-contact"
+               aria-label="WhatsApp">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+            </a>
+
+        </div>
+
+        <div class="sl-copyright">
+
+            &copy; <span id="slYear"></span>
+
+            New Look Suits &amp; Sarees.
+            All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+
+    <a href="#"
+       class="sl-floating-whatsapp whatsapp-contact"
+       id="slFloatingWhatsApp"
+       aria-label="Chat on WhatsApp">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+    <!-- =====================================
+         FULLSCREEN IMAGE PREVIEW
+    ====================================== -->
+
+    <dialog class="sl-image-modal"
+            id="slImageModal"
+            aria-labelledby="slModalTitle">
+
+        <div class="sl-modal-toolbar">
+
+            <span class="sl-modal-title"
+                  id="slModalTitle">
+
+                Product Preview
+
+            </span>
+
+            <div class="sl-modal-controls">
+
+                <button type="button"
+                        id="slZoomOut"
+                        aria-label="Zoom out">
+
+                    −
+
+                </button>
+
+                <button type="button"
+                        id="slZoomIn"
+                        aria-label="Zoom in">
+
+                    +
+
+                </button>
+
+                <button type="button"
+                        id="slResetZoom">
+
+                    Reset
+
+                </button>
+
+                <button type="button"
+                        id="slCloseModal"
+                        aria-label="Close image preview">
+
+                    <i class="fa-solid fa-xmark"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="sl-modal-image-area"
+             id="slModalImageArea">
+
+            <img id="slModalImage"
+                 alt="Product preview"
+                 draggable="false">
+
+        </div>
+
+        <div class="sl-zoom-instruction">
+
+            Pinch or scroll to zoom • Drag to move
+
+        </div>
+
+    </dialog>
+
+    <!-- =====================================
+         SAREES AND LEHENGAS JAVASCRIPT
+
+         Original script.js controls navbar.
+    ====================================== -->
+
+    <script>
+
+        (() => {
+
+            "use strict";
+
+            /* =================================
+               WHATSAPP NUMBER
+            ================================== */
+
+            const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+
+            /* =================================
+               DISCOUNT SETTINGS
+            ================================== */
+
+            const DISCOUNT = 60;
+
+            const SALE_OFFER =
+                `FLAT ${DISCOUNT}% OFF ON SAREES & LEHENGAS COLLECTION`;
+
+            /* =================================
+               ALL 20 PRODUCTS
+
+               First 10 cards are sarees.
+               Next 10 cards are lehengas.
+
+               Edit names and prices later.
+            ================================== */
+
+            const products = [
+
+                {
+                    id: 1,
+                    code: "NL-SL001",
+                    name: "Designer Saree 01",
+                    oldPrice: 5000,
+                    image: "sl1-1.jpg"
+                },
+
+                {
+                    id: 2,
+                    code: "NL-SL002",
+                    name: "Designer Saree 02",
+                    oldPrice: 6000,
+                    image: "sl2-1.jpg"
+                },
+
+                {
+                    id: 3,
+                    code: "NL-SL003",
+                    name: "Designer Saree 03",
+                    oldPrice: 7500,
+                    image: "sl3-1.jpg"
+                },
+
+                {
+                    id: 4,
+                    code: "NL-SL004",
+                    name: "Designer Saree 04",
+                    oldPrice: 4500,
+                    image: "sl4-1.jpg"
+                },
+
+                {
+                    id: 5,
+                    code: "NL-SL005",
+                    name: "Designer Saree 05",
+                    oldPrice: 8000,
+                    image: "sl5-1.jpg"
+                },
+
+                {
+                    id: 6,
+                    code: "NL-SL006",
+                    name: "Designer Saree 06",
+                    oldPrice: 5500,
+                    image: "sl6-1.jpg"
+                },
+
+                {
+                    id: 7,
+                    code: "NL-SL007",
+                    name: "Designer Saree 07",
+                    oldPrice: 6500,
+                    image: "sl7-1.jpg"
+                },
+
+                {
+                    id: 8,
+                    code: "NL-SL008",
+                    name: "Designer Saree 08",
+                    oldPrice: 9000,
+                    image: "sl8-1.jpg"
+                },
+
+                {
+                    id: 9,
+                    code: "NL-SL009",
+                    name: "Designer Saree 09",
+                    oldPrice: 10000,
+                    image: "sl9-1.jpg"
+                },
+
+                {
+                    id: 10,
+                    code: "NL-SL010",
+                    name: "Designer Saree 10",
+                    oldPrice: 7000,
+                    image: "sl10-1.jpg"
+                },
+
+                {
+                    id: 11,
+                    code: "NL-SL011",
+                    name: "Designer Lehenga 01",
+                    oldPrice: 15000,
+                    image: "sl11-1.jpg"
+                },
+
+                {
+                    id: 12,
+                    code: "NL-SL012",
+                    name: "Designer Lehenga 02",
+                    oldPrice: 12000,
+                    image: "sl12-1.jpg"
+                },
+
+                {
+                    id: 13,
+                    code: "NL-SL013",
+                    name: "Designer Lehenga 03",
+                    oldPrice: 18000,
+                    image: "sl13-1.jpg"
+                },
+
+                {
+                    id: 14,
+                    code: "NL-SL014",
+                    name: "Designer Lehenga 04",
+                    oldPrice: 20000,
+                    image: "sl14-1.jpg"
+                },
+
+                {
+                    id: 15,
+                    code: "NL-SL015",
+                    name: "Designer Lehenga 05",
+                    oldPrice: 16000,
+                    image: "sl15-1.jpg"
+                },
+
+                {
+                    id: 16,
+                    code: "NL-SL016",
+                    name: "Designer Lehenga 06",
+                    oldPrice: 22000,
+                    image: "sl16-1.jpg"
+                },
+
+                {
+                    id: 17,
+                    code: "NL-SL017",
+                    name: "Designer Lehenga 07",
+                    oldPrice: 25000,
+                    image: "sl17-1.jpg"
+                },
+
+                {
+                    id: 18,
+                    code: "NL-SL018",
+                    name: "Designer Lehenga 08",
+                    oldPrice: 19000,
+                    image: "sl18-1.jpg"
+                },
+
+                {
+                    id: 19,
+                    code: "NL-SL019",
+                    name: "Designer Lehenga 09",
+                    oldPrice: 28000,
+                    image: "sl19-1.jpg"
+                },
+
+                {
+                    id: 20,
+                    code: "NL-SL020",
+                    name: "Designer Lehenga 10",
+                    oldPrice: 30000,
+                    image: "sl20-1.jpg"
+                }
+
+            ];
+
+            /* =================================
+               FORMAT PRICE
+            ================================== */
+
+            function formatPrice(price) {
+
+                return "₹" +
+                    price.toLocaleString("en-IN");
+
+            }
+
+            /* =================================
+               CREATE WHATSAPP LINK
+            ================================== */
+
+            function whatsappLink(message) {
+
+                return "https://wa.me/" +
+                    WHATSAPP_NUMBER +
+                    "?text=" +
+                    encodeURIComponent(message);
+
+            }
+
+            /* =================================
+               FULLSCREEN IMAGE ZOOM
+            ================================== */
+
+            const imageModal =
+                document.getElementById("slImageModal");
+
+            const modalImage =
+                document.getElementById("slModalImage");
+
+            const modalImageArea =
+                document.getElementById("slModalImageArea");
+
+            const modalTitle =
+                document.getElementById("slModalTitle");
+
+            let scale = 1;
+            let positionX = 0;
+            let positionY = 0;
+            let lastX = 0;
+            let lastY = 0;
+            let previousDistance = 0;
+            let previousOverflow = "";
+            let previousFocus = null;
+
+            const pointers = new Map();
+
+            function updateTransform() {
+
+                modalImage.style.transform =
+                    `translate(${positionX}px, ${positionY}px)
+                     scale(${scale})`;
+
+            }
+
+            function resetImage() {
+
+                scale = 1;
+                positionX = 0;
+                positionY = 0;
+
+                updateTransform();
+
+            }
+
+            function changeZoom(amount) {
+
+                scale = Math.max(
+                    1,
+                    Math.min(4, scale + amount)
+                );
+
+                if (scale === 1) {
+                    positionX = 0;
+                    positionY = 0;
+                }
+
+                updateTransform();
+
+            }
+
+            function openImage(src, title) {
+
+                if (imageModal.open) {
+                    return;
+                }
+
+                previousFocus =
+                    document.activeElement;
+
+                previousOverflow =
+                    document.body.style.overflow;
+
+                modalImage.src = src;
+                modalImage.alt = title;
+                modalTitle.textContent = title;
+
+                resetImage();
+
+                imageModal.showModal();
+
+                document.body.style.overflow =
+                    "hidden";
+
+            }
+
+            function closeImage() {
+
+                imageModal.close();
+
+            }
+
+            imageModal.addEventListener(
+                "close",
+                function() {
+
+                    document.body.style.overflow =
+                        previousOverflow;
+
+                    pointers.clear();
+
+                    previousDistance = 0;
+
+                    resetImage();
+
+                    if (previousFocus) {
+                        previousFocus.focus();
+                    }
+
+                }
+            );
+
+            document.getElementById("slCloseModal")
+                .addEventListener("click", closeImage);
+
+            document.getElementById("slZoomIn")
+                .addEventListener("click", function() {
+
+                    changeZoom(0.5);
+
+                });
+
+            document.getElementById("slZoomOut")
+                .addEventListener("click", function() {
+
+                    changeZoom(-0.5);
+
+                });
+
+            document.getElementById("slResetZoom")
+                .addEventListener("click", resetImage);
+
+            /* MOUSE WHEEL ZOOM */
+
+            modalImageArea.addEventListener(
+                "wheel",
+                function(event) {
+
+                    event.preventDefault();
+
+                    changeZoom(
+                        event.deltaY < 0
+                            ? 0.25
+                            : -0.25
+                    );
+
+                },
+                { passive: false }
+            );
+
+            /* DOUBLE CLICK ZOOM */
+
+            modalImageArea.addEventListener(
+                "dblclick",
+                function() {
+
+                    if (scale > 1) {
+                        resetImage();
+                    } else {
+                        changeZoom(1);
+                    }
+
+                }
+            );
+
+            /* TOUCH PINCH AND DRAG */
+
+            modalImageArea.addEventListener(
+                "pointerdown",
+                function(event) {
+
+                    pointers.set(event.pointerId, {
+                        x: event.clientX,
+                        y: event.clientY
+                    });
+
+                    modalImageArea.setPointerCapture(
+                        event.pointerId
+                    );
+
+                    lastX = event.clientX;
+                    lastY = event.clientY;
+                    previousDistance = 0;
+
+                }
+            );
+
+            modalImageArea.addEventListener(
+                "pointermove",
+                function(event) {
+
+                    if (!pointers.has(event.pointerId)) {
+                        return;
+                    }
+
+                    pointers.set(event.pointerId, {
+                        x: event.clientX,
+                        y: event.clientY
+                    });
+
+                    if (pointers.size === 2) {
+
+                        const points =
+                            Array.from(pointers.values());
+
+                        const distance = Math.hypot(
+                            points[0].x - points[1].x,
+                            points[0].y - points[1].y
+                        );
+
+                        if (previousDistance > 0) {
+
+                            scale = Math.max(
+                                1,
+                                Math.min(
+                                    4,
+                                    scale *
+                                    distance /
+                                    previousDistance
+                                )
+                            );
+
+                            if (scale === 1) {
+                                positionX = 0;
+                                positionY = 0;
+                            }
+
+                            updateTransform();
+
+                        }
+
+                        previousDistance = distance;
+
+                    } else if (
+                        pointers.size === 1 &&
+                        scale > 1
+                    ) {
+
+                        positionX +=
+                            event.clientX - lastX;
+
+                        positionY +=
+                            event.clientY - lastY;
+
+                        updateTransform();
+
+                    }
+
+                    lastX = event.clientX;
+                    lastY = event.clientY;
+
+                }
+            );
+
+            function endPointer(event) {
+
+                pointers.delete(event.pointerId);
+
+                previousDistance = 0;
+
+                if (pointers.size === 1) {
+
+                    const point =
+                        Array.from(pointers.values())[0];
+
+                    lastX = point.x;
+                    lastY = point.y;
+
+                }
+
+            }
+
+            modalImageArea.addEventListener(
+                "pointerup",
+                endPointer
+            );
+
+            modalImageArea.addEventListener(
+                "pointercancel",
+                endPointer
+            );
+
+            /* =================================
+               GENERATE ALL 20 PRODUCT CARDS
+            ================================== */
+
+            const productGrid =
+                document.getElementById("slProductGrid");
+
+            products.forEach(product => {
+
+                /* AUTOMATIC 60% DISCOUNT */
+
+                const salePrice = Math.round(
+                    product.oldPrice *
+                    (100 - DISCOUNT) / 100
+                );
+
+                const imagePath =
+                    "./images/sarees-lehengas/" +
+                    product.image;
+
+                const message =
+
+                    "Hello New Look Suits & Sarees!\n\n" +
+
+                    "I am interested in this product.\n\n" +
+
+                    "Collection: Sarees & Lehengas\n" +
+
+                    "Product: " + product.name + "\n" +
+
+                    "Product Code: " + product.code + "\n" +
+
+                    "Price: " + formatPrice(salePrice) + "\n\n" +
+
+                    "Please confirm availability.";
+
+                const card =
+                    document.createElement("article");
+
+                card.className = "sl-product-card";
+
+                card.innerHTML = `
+
+                    <div class="sl-product-image">
+
+                        <span class="sl-sale-badge">
+
+                            SALE
+
+                        </span>
+
+                        <span class="sl-discount-badge">
+
+                            ${DISCOUNT}% OFF
+
+                        </span>
+
+                        <button class="sl-zoom-button"
+                                type="button"
+                                aria-label="Preview product">
+
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="sl-product-details">
+
+                        <span class="sl-product-code">
+
+                            ${product.code}
+
+                        </span>
+
+                        <h3 class="sl-product-name">
+
+                            ${product.name}
+
+                        </h3>
+
+                        <div class="sl-price-row">
+
+                            <span class="sl-current-price">
+
+                                ${formatPrice(salePrice)}
+
+                            </span>
+
+                            <span class="sl-old-price">
+
+                                ${formatPrice(product.oldPrice)}
+
+                            </span>
+
+                        </div>
+
+                        <a class="sl-buy-button whatsapp-contact"
+                           href="${whatsappLink(message)}"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <i class="fa-brands fa-whatsapp"></i>
+
+                            Buy via WhatsApp
+
+                        </a>
+
+                    </div>
+
+                `;
+
+                productGrid.appendChild(card);
+
+                const imageArea =
+                    card.querySelector(".sl-product-image");
+
+                const zoomButton =
+                    card.querySelector(".sl-zoom-button");
+
+                /* =============================
+                   LOAD PHOTO ONLY IF IT EXISTS
+
+                   Cards remain visible even
+                   without product photos.
+                ============================== */
+
+                const imageCheck = new Image();
+
+                imageCheck.onload = function() {
+
+                    imageArea.style.backgroundImage =
+                        `url("${imagePath}")`;
+
+                    imageArea.classList.add("has-image");
+
+                    imageArea.addEventListener(
+                        "click",
+                        function() {
+
+                            openImage(
+                                imagePath,
+                                product.name
+                            );
+
+                        }
+                    );
+
+                    zoomButton.addEventListener(
+                        "click",
+                        function(event) {
+
+                            event.stopPropagation();
+
+                            openImage(
+                                imagePath,
+                                product.name
+                            );
+
+                        }
+                    );
+
+                };
+
+                imageCheck.onerror = function() {
+
+                    imageArea.style.backgroundImage =
+                        "none";
+
+                };
+
+                imageCheck.src = imagePath;
+
+            });
+
+            document.getElementById("slProductCount")
+                .textContent =
+                "Showing " +
+                products.length +
+                " Products";
+
+            /* =================================
+               ANIMATED 60% DISCOUNT BANNER
+            ================================== */
+
+            const offerBanner =
+                document.getElementById("slOfferBanner");
+
+            const offerTrack =
+                document.getElementById("slOfferTrack");
+
+            const offerPause =
+                document.getElementById("slOfferPause");
+
+            const offerMessages = [
+
+                SALE_OFFER,
+
+                "EXCLUSIVE ROYAL COLLECTION",
+
+                SALE_OFFER
+
+            ];
+
+            function createOfferGroup(hidden) {
+
+                const group =
+                    document.createElement("div");
+
+                group.className = "sl-offer-group";
+
+                if (hidden) {
+
+                    group.setAttribute(
+                        "aria-hidden",
+                        "true"
+                    );
+
+                }
+
+                offerMessages.forEach(message => {
+
+                    const item =
+                        document.createElement("span");
+
+                    item.className = "sl-offer-item";
+
+                    item.innerHTML =
+                        '<i class="fa-solid fa-diamond"></i>';
+
+                    item.appendChild(
+                        document.createTextNode(message)
+                    );
+
+                    group.appendChild(item);
+
+                });
+
+                return group;
+
+            }
+
+            offerTrack.appendChild(
+                createOfferGroup(false)
+            );
+
+            offerTrack.appendChild(
+                createOfferGroup(true)
+            );
+
+            offerPause.addEventListener(
+                "click",
+                function() {
+
+                    const paused =
+                        offerBanner.classList.toggle(
+                            "paused"
+                        );
+
+                    offerPause.innerHTML = paused
+
+                        ? '<i class="fa-solid fa-play"></i>'
+
+                        : '<i class="fa-solid fa-pause"></i>';
+
+                    offerPause.setAttribute(
+                        "aria-label",
+                        paused
+                            ? "Play offer animation"
+                            : "Pause offer animation"
+                    );
+
+                    offerPause.setAttribute(
+                        "aria-pressed",
+                        String(paused)
+                    );
+
+                }
+            );
+
+            /* =================================
+               GENERAL WHATSAPP BUTTONS
+            ================================== */
+
+            const generalMessage =
+
+                "Hello New Look Suits & Sarees! " +
+
+                "I would like to know more about your " +
+
+                "Sarees & Lehengas collection.";
+
+            [
+
+                "slAssistanceWhatsApp",
+
+                "slFooterWhatsApp",
+
+                "slFloatingWhatsApp"
+
+            ].forEach(id => {
+
+                const link =
+                    document.getElementById(id);
+
+                link.href =
+                    whatsappLink(generalMessage);
+
+                link.target = "_blank";
+
+                link.rel = "noopener noreferrer";
+
+            });
+
+            /* =================================
+               AUTOMATIC COPYRIGHT YEAR
+            ================================== */
+
+            document.getElementById("slYear")
+                .textContent =
+                new Date().getFullYear();
+
+        })();
+
+    </script>
+
+</body>
+
+</html>

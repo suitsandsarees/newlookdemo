@@ -1,0 +1,1555 @@
+
+/* ==========================================
+   NEW LOOK SUITS & SAREES
+   COLORS AND IMAGE SETTINGS
+========================================== */
+
+:root {
+
+    /* BRAND COLORS */
+
+    --wine: #651f36;
+    --wine-dark: #451124;
+    --gold: #b79560;
+    --ivory: #f9f5ee;
+    --white: #ffffff;
+    --text: #292222;
+    --muted: #80736e;
+
+    /* DESKTOP BANNER */
+
+    --desktop-banner:
+        url("./images/4.jpg.png"),
+        url("./4.jpg.png"),
+        url("./images/4.png"),
+        url("./4.png"),
+        url("./images/4.jpg"),
+        url("./4.jpg");
+
+    /* MOBILE BANNER */
+
+    --mobile-banner:
+        url("./images/5.jpg.png"),
+        url("./5.jpg.png"),
+        url("./images/5.png"),
+        url("./5.png"),
+        url("./images/5.jpg"),
+        url("./5.jpg");
+
+    /* BRIDAL WEAR */
+
+    --bridal-image:
+        url("./images/2.jpg.jpg"),
+        url("./2.jpg.jpg"),
+        url("./images/2.jpg"),
+        url("./2.jpg"),
+        url("./images/2.png"),
+        url("./2.png");
+
+    /* TRADITIONAL KHADA DUPATTA */
+
+    --traditional-image:
+        url("./images/3.jpg.png"),
+        url("./3.jpg.png"),
+        url("./images/3.png"),
+        url("./3.png"),
+        url("./images/3.jpg"),
+        url("./3.jpg");
+
+    /* PARTY WEAR */
+
+    --party-image:
+        url("./images/7.jpg.jpg"),
+        url("./7.jpg.jpg"),
+        url("./images/7.jpg"),
+        url("./7.jpg"),
+        url("./images/7.png"),
+        url("./7.png");
+
+    /* SAREES */
+
+    --saree-image:
+        url("Forest\ Green\ Embroidered\ Anarkali\ Portrait.png"),
+        url("./1.jpg.png"),
+        url("./images/1.png"),
+        url("./1.png"),
+        url("./images/1.jpg"),
+        url("./1.jpg");
+
+    /* SUIT MATERIALS - UPDATED TO 9.PNG */
+
+    --suit-image:
+        url("Opulent\ Maroon\ and\ Ivory\ Bridal\ Portrait.png"),
+        url("./8.png"),
+        url("./images/8.png.png"),
+        url("./8.png.png");
+
+    /* CASUAL READYMADE - UPDATED TO 8.PNG */
+
+    --casual-image:
+        url("./images/9.png"),
+        url("./9.png"),
+        url("./images/9.png.png"),
+        url("./9.png.png");
+
+}
+
+/* ==========================================
+   GLOBAL STYLING
+========================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'Jost', sans-serif;
+    background: var(--ivory);
+    color: var(--text);
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body.menu-open {
+    overflow: hidden;
+}
+
+main {
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 4px;
+}
+
+/* ==========================================
+   ANNOUNCEMENT BAR
+========================================== */
+
+.announcement {
+    background: var(--wine);
+    color: #f7e7cb;
+    text-align: center;
+    padding: 9px 10px;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+/* ==========================================
+   NAVIGATION BAR
+========================================== */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+
+    background: var(--ivory);
+
+    border-bottom: 1px solid #e6dccc;
+
+    margin: 0;
+
+    overflow: visible;
+}
+
+.nav-container {
+    max-width: 1400px;
+    margin: auto;
+    min-height: 72px;
+
+    padding: 10px 16px;
+
+    display: grid;
+
+    grid-template-columns: 44px minmax(0, 1fr) 44px;
+
+    align-items: center;
+}
+
+/* ==========================================
+   BRAND LOGO
+========================================== */
+
+.brand {
+    text-align: center;
+    color: var(--wine);
+}
+
+.brand h1 {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    line-height: 1;
+}
+
+.brand span {
+    display: block;
+
+    color: #92713e;
+
+    font-size: 8px;
+    letter-spacing: 3px;
+
+    margin-top: 5px;
+}
+
+/* ==========================================
+   HAMBURGER MENU
+   PURE CSS ICON
+========================================== */
+
+.menu-toggle {
+    position: relative;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 5px;
+
+    width: 44px;
+    height: 44px;
+
+    background: transparent;
+
+    border: none;
+
+    cursor: pointer;
+
+    z-index: 10001;
+
+    touch-action: manipulation;
+
+    pointer-events: auto;
+}
+
+.menu-toggle span {
+    display: block;
+
+    width: 23px;
+    height: 2px;
+
+    background: var(--wine);
+
+    border-radius: 2px;
+
+    transition: transform .3s ease,
+                opacity .3s ease;
+}
+
+/* HAMBURGER TO CLOSE ICON */
+
+.menu-toggle.active span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.active span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+/* ==========================================
+   NAVIGATION ICONS
+========================================== */
+
+.nav-icons {
+    display: flex;
+
+    justify-content: flex-end;
+    align-items: center;
+
+    color: var(--wine);
+
+    font-size: 21px;
+}
+
+.nav-icons a {
+    display: grid;
+
+    place-items: center;
+
+    width: 44px;
+    height: 44px;
+}
+
+/* ==========================================
+   MOBILE NAVIGATION MENU
+========================================== */
+
+.nav-links {
+    position: absolute;
+
+    top: 100%;
+    left: 0;
+
+    width: 100%;
+
+    display: none;
+
+    flex-direction: column;
+
+    background: var(--ivory);
+
+    padding: 12px 22px 22px;
+
+    max-height: 75vh;
+
+    overflow-y: auto;
+
+    z-index: 10000;
+
+    box-shadow: 0 12px 25px rgba(0, 0, 0, .12);
+}
+
+.nav-links.active {
+    display: flex;
+}
+
+.nav-links a {
+    display: block;
+
+    width: 100%;
+
+    padding: 16px 5px;
+
+    border-bottom: 1px solid #e6dccc;
+
+    font-size: 15px;
+
+    font-weight: 500;
+
+    color: var(--wine);
+
+    transition: color .3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
+
+/* MOBILE MENU OVERLAY */
+
+.menu-overlay {
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(25, 8, 15, .45);
+
+    z-index: 9998;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    pointer-events: none;
+
+    transition: opacity .3s ease,
+                visibility .3s ease;
+}
+
+.menu-overlay.active {
+    opacity: 1;
+
+    visibility: visible;
+
+    pointer-events: auto;
+}
+
+/* ==========================================
+   MOBILE HERO BANNER
+========================================== */
+
+.hero {
+    position: relative;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    width: 100%;
+
+    min-height: 500px;
+
+    min-height: clamp(460px, 70svh, 700px);
+
+    margin: 0;
+
+    padding: 0;
+
+    border: none;
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+    background-color: var(--wine-dark);
+
+    background-image:
+
+        linear-gradient(
+            to top,
+            rgba(35, 9, 20, .94) 0%,
+            rgba(35, 9, 20, .35) 45%,
+            transparent 85%
+        ),
+
+        var(--mobile-banner);
+
+    background-size: cover;
+
+    background-position: center top;
+
+    background-repeat: no-repeat;
+}
+
+.desktop-banner-link {
+    display: none;
+}
+
+/* ==========================================
+   MOBILE HERO CONTENT
+========================================== */
+
+.hero-content {
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    max-width: 1250px;
+
+    margin: 0 auto;
+
+    padding: 45px 20px 32px;
+
+    text-align: center;
+
+    color: var(--white);
+
+    animation: fadeUp .8s ease both;
+}
+
+.hero-tag {
+    display: block;
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+    text-transform: uppercase;
+
+    color: #efd3a4;
+
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: clamp(40px, 12vw, 58px);
+
+    font-weight: 500;
+
+    line-height: .98;
+
+    margin-bottom: 18px;
+}
+
+.hero h2 em {
+    color: #efd3a4;
+
+    font-weight: 400;
+}
+
+.hero p {
+    max-width: 320px;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    color: #f2e6df;
+
+    margin: 0 auto 22px;
+}
+
+/* HERO BUTTON */
+
+.hero-btn {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    padding: 15px 24px;
+
+    min-height: 44px;
+
+    background: var(--ivory);
+
+    color: var(--wine);
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+
+    transition: background .3s ease;
+}
+
+.hero-btn:hover {
+    background: var(--gold);
+
+    color: var(--wine-dark);
+}
+
+/* ==========================================
+   HERITAGE STRIP
+========================================== */
+
+.heritage-strip {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 9px;
+
+    background: var(--wine);
+
+    color: #e9d2ab;
+
+    margin: 0;
+
+    padding: 14px 8px;
+
+    font-size: 8px;
+
+    letter-spacing: .8px;
+
+    text-transform: uppercase;
+}
+
+.heritage-strip i {
+    font-size: 6px;
+}
+
+/* ==========================================
+   COLLECTIONS SECTION
+========================================== */
+
+.collections {
+    width: 100%;
+
+    max-width: 1400px;
+
+    margin: auto;
+
+    padding: 38px 13px 45px;
+}
+
+.section-heading {
+    text-align: center;
+
+    margin-bottom: 25px;
+}
+
+.eyebrow {
+    color: #92713e;
+
+    font-size: 9px;
+
+    font-weight: 500;
+
+    letter-spacing: 3px;
+
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: clamp(30px, 9vw, 42px);
+
+    font-weight: 600;
+
+    line-height: 1.1;
+
+    color: var(--wine);
+
+    margin: 12px 0;
+}
+
+.section-heading p {
+    font-size: 12px;
+
+    color: var(--muted);
+
+    line-height: 1.7;
+}
+
+/* GOLD DECORATIVE LINE */
+
+.ornament {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    margin: 15px auto;
+
+    color: var(--gold);
+}
+
+.ornament::before,
+.ornament::after {
+    content: "";
+
+    width: 45px;
+
+    height: 1px;
+
+    background: var(--gold);
+}
+
+.ornament i {
+    font-size: 10px;
+}
+
+/* ==========================================
+   COLLECTION GRID
+   TWO CARDS PER ROW ON MOBILE
+========================================== */
+
+.collection-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    column-gap: 12px;
+
+    row-gap: 20px;
+}
+
+/* ==========================================
+   COLLECTION CARDS
+========================================== */
+
+.collection-card {
+    position: relative;
+
+    display: block;
+
+    width: 100%;
+
+    aspect-ratio: 2 / 3;
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+    background-color: #38221c;
+
+    border-radius: 50% 50% 4px 4px / 30% 30% 4px 4px;
+
+    border: 1px solid #d9c5a5;
+
+    box-shadow: 0 4px 12px rgba(65, 24, 35, .08);
+
+    transition: transform .3s ease,
+                box-shadow .3s ease;
+}
+
+/* ==========================================
+   COMMON COLLECTION IMAGE SETTINGS
+========================================== */
+
+.collection-card::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    z-index: 0;
+
+    background-size: cover;
+
+    background-position: center top;
+
+    background-repeat: no-repeat;
+
+    transition: transform .7s ease;
+}
+
+/* ==========================================
+   01. BRIDAL WEAR
+========================================== */
+
+.bridal-card::before {
+    background-image: var(--bridal-image);
+
+    background-position: center top;
+}
+
+/* ==========================================
+   02. TRADITIONAL KHADA DUPATTA
+========================================== */
+
+.traditional-card::before {
+    background-image: var(--traditional-image);
+
+    background-position: center top;
+}
+
+/* ==========================================
+   03. PARTY WEAR
+========================================== */
+
+.party-card::before {
+    background-image: var(--party-image);
+
+    background-position: center top;
+}
+
+/* ==========================================
+   04. SAREES
+   FULL PHOTOGRAPH WITHOUT CROPPING
+========================================== */
+
+.saree-card {
+    background-color: #38221c;
+
+    border-radius: 10px 10px 4px 4px;
+}
+
+.saree-card::before {
+    background-image: var(--saree-image);
+
+    background-size: contain;
+
+    background-position: center 30%;
+
+    background-repeat: no-repeat;
+}
+
+/* ==========================================
+   05. SUIT MATERIALS
+   IMAGE: 9.PNG
+========================================== */
+
+.suit-card::before {
+    background-image: var(--suit-image);
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+}
+
+/* ==========================================
+   06. CASUAL READYMADES
+   IMAGE: 8.PNG
+========================================== */
+
+.casual-card::before {
+    background-image: var(--casual-image);
+
+    background-size: cover;
+
+    background-position: center top;
+
+    background-repeat: no-repeat;
+}
+
+/* ==========================================
+   COLLECTION IMAGE GRADIENT
+========================================== */
+
+.collection-card::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        to top,
+        rgba(31, 8, 17, .96) 0%,
+        rgba(31, 8, 17, .55) 25%,
+        rgba(31, 8, 17, .12) 50%,
+        transparent 75%
+    );
+
+    z-index: 1;
+
+    pointer-events: none;
+}
+
+/* LIGHTER GRADIENT FOR SAREES */
+
+.saree-card::after {
+    background: linear-gradient(
+        to top,
+        rgba(31, 8, 17, .96) 0%,
+        rgba(31, 8, 17, .45) 25%,
+        transparent 40%
+    );
+}
+
+/* ==========================================
+   COLLECTION CARD NUMBER
+========================================== */
+
+.card-number {
+    position: absolute;
+
+    top: 22px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    z-index: 2;
+
+    display: grid;
+
+    place-items: center;
+
+    width: 27px;
+
+    height: 27px;
+
+    background: rgba(249, 245, 238, .94);
+
+    color: var(--wine);
+
+    border-radius: 50%;
+
+    font-size: 9px;
+
+    border: 1px solid var(--gold);
+}
+
+/* ==========================================
+   COLLECTION CARD TEXT
+========================================== */
+
+.card-content {
+    position: absolute;
+
+    bottom: 0;
+
+    left: 0;
+
+    right: 0;
+
+    z-index: 3;
+
+    padding: 20px 6px 17px;
+
+    text-align: center;
+
+    color: var(--white);
+}
+
+.card-subtitle {
+    display: block;
+
+    color: #efd3a4;
+
+    font-size: 8px;
+
+    letter-spacing: .8px;
+
+    text-transform: uppercase;
+}
+
+.card-content h3 {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: clamp(20px, 6vw, 30px);
+
+    font-weight: 600;
+
+    line-height: 1.05;
+
+    margin: 7px 0 12px;
+}
+
+.explore-link {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    border-bottom: 1px solid #d9bc8b;
+
+    padding-bottom: 5px;
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+
+    color: #f5e6cc;
+}
+
+/* ==========================================
+   COLLECTION HOVER EFFECTS
+========================================== */
+
+@media (hover: hover) {
+
+    .collection-card:not(.saree-card):hover::before {
+        transform: scale(1.07);
+    }
+
+    .collection-card:hover {
+        box-shadow: 0 8px 25px rgba(65, 24, 35, .18);
+    }
+
+}
+
+.collection-card:active {
+    transform: scale(.985);
+}
+
+/* ==========================================
+   ABOUT US SECTION
+========================================== */
+
+.brand-message {
+    background: #eee4d6;
+
+    text-align: center;
+
+    padding: 40px 20px;
+}
+
+.brand-message h2 {
+    font-family: 'Cormorant Garamond', serif;
+
+    color: var(--wine);
+
+    font-size: 36px;
+
+    font-weight: 500;
+
+    line-height: 1.1;
+
+    margin: 12px 0 18px;
+}
+
+.brand-message p {
+    max-width: 550px;
+
+    margin: auto;
+
+    color: var(--muted);
+
+    font-size: 13px;
+
+    line-height: 1.9;
+}
+
+.about-btn {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    margin-top: 25px;
+
+    padding: 13px 20px;
+
+    background: var(--wine);
+
+    color: var(--white);
+
+    font-size: 10px;
+
+    letter-spacing: 1px;
+
+    text-transform: uppercase;
+
+    border: 1px solid var(--wine);
+
+    transition: .3s ease;
+}
+
+.about-btn:hover {
+    background: transparent;
+
+    color: var(--wine);
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer {
+    background: var(--wine-dark);
+
+    color: #e8d4bd;
+
+    padding: 35px 20px 65px;
+
+    text-align: center;
+}
+
+footer h2 {
+    font-family: 'Cormorant Garamond', serif;
+
+    font-size: 32px;
+
+    letter-spacing: 3px;
+
+    color: var(--white);
+}
+
+.footer-eyebrow {
+    display: block;
+
+    color: #e9d2ab;
+
+    font-size: 9px;
+
+    letter-spacing: 4px;
+
+    margin-top: 4px;
+}
+
+footer p {
+    font-size: 12px;
+
+    line-height: 1.7;
+
+    margin-top: 12px;
+}
+
+.footer-links {
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+    margin-top: 22px;
+
+    font-size: 12px;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+/* SOCIAL MEDIA ICONS */
+
+.social-links {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    font-size: 21px;
+
+    margin: 22px 0;
+}
+
+.social-links a {
+    display: grid;
+
+    place-items: center;
+
+    width: 44px;
+
+    height: 44px;
+
+    border: 1px solid #b7956066;
+
+    border-radius: 50%;
+
+    transition: .3s ease;
+}
+
+.social-links a:hover {
+    background: var(--gold);
+
+    color: var(--wine-dark);
+}
+
+/* COPYRIGHT */
+
+.copyright {
+    border-top: 1px solid rgba(183, 149, 96, .25);
+
+    padding-top: 20px;
+
+    margin-top: 20px;
+
+    font-size: 10px;
+
+    line-height: 1.8;
+
+    color: #d3bda6;
+}
+
+/* ==========================================
+   FLOATING WHATSAPP BUTTON
+========================================== */
+
+.whatsapp {
+    position: fixed;
+
+    right: 14px;
+
+    bottom: 16px;
+
+    bottom: max(16px, env(safe-area-inset-bottom));
+
+    display: grid;
+
+    place-items: center;
+
+    width: 49px;
+
+    height: 49px;
+
+    border-radius: 50%;
+
+    background: #198754;
+
+    color: white;
+
+    font-size: 27px;
+
+    z-index: 999;
+
+    box-shadow: 0 5px 20px #0003;
+
+    transition: transform .3s ease;
+}
+
+.whatsapp:hover {
+    transform: scale(1.08);
+}
+
+/* ==========================================
+   ANIMATION
+========================================== */
+
+@keyframes fadeUp {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+
+}
+
+/* ==========================================
+   SMALL MOBILE DEVICES
+========================================== */
+
+@media (max-width: 360px) {
+
+    .brand h1 {
+        font-size: 25px;
+    }
+
+    .brand span {
+        letter-spacing: 2px;
+    }
+
+    .hero-tag {
+        letter-spacing: 2px;
+    }
+
+    .collection-grid {
+        column-gap: 9px;
+    }
+
+    .card-content h3 {
+        font-size: 21px;
+    }
+
+    .card-subtitle {
+        font-size: 7px;
+    }
+
+    .heritage-strip {
+        gap: 6px;
+
+        font-size: 7px;
+    }
+
+}
+
+/* ==========================================
+   TABLET AND DESKTOP RESPONSIVE DESIGN
+========================================== */
+
+@media (min-width: 769px) {
+
+    body.menu-open {
+        overflow: auto;
+    }
+
+    .announcement {
+        font-size: 10px;
+
+        letter-spacing: 2px;
+    }
+
+    .nav-container {
+        min-height: 80px;
+
+        padding: 12px 5%;
+
+        display: flex;
+
+        justify-content: space-between;
+
+        gap: 20px;
+    }
+
+    .brand h1 {
+        font-size: 35px;
+
+        letter-spacing: 3px;
+    }
+
+    .brand span {
+        font-size: 9px;
+
+        letter-spacing: 4px;
+    }
+
+    /* HIDE MOBILE HAMBURGER */
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .menu-overlay,
+    .menu-overlay.active {
+        display: none;
+    }
+
+    /* DESKTOP NAVIGATION */
+
+    .nav-links,
+    .nav-links.active {
+        display: flex;
+
+        position: static;
+
+        width: auto;
+
+        max-height: none;
+
+        overflow: visible;
+
+        flex-direction: row;
+
+        align-items: center;
+
+        gap: clamp(14px, 2vw, 30px);
+
+        background: transparent;
+
+        padding: 0;
+
+        box-shadow: none;
+    }
+
+    .nav-links a {
+        width: auto;
+
+        border: none;
+
+        padding: 10px 0;
+
+        font-size: 13px;
+
+        white-space: nowrap;
+    }
+
+    /* ======================================
+       DESKTOP BANNER
+       FULL WIDTH - NO WHITE GAPS
+    ====================================== */
+
+    .hero {
+        display: block;
+
+        width: 100%;
+
+        height: auto;
+
+        min-height: 0;
+
+        aspect-ratio: 3 / 2;
+
+        margin: 0;
+
+        padding: 0;
+
+        border: none;
+
+        background-image: var(--desktop-banner);
+
+        background-size: cover;
+
+        background-position: center;
+
+        background-repeat: no-repeat;
+
+        background-color: #38221c;
+    }
+
+    /* DESKTOP IMAGE ALREADY CONTAINS TEXT */
+
+    .hero-content {
+        display: none;
+    }
+
+    /* CLICKABLE DESKTOP BANNER */
+
+    .desktop-banner-link {
+        display: block;
+
+        position: absolute;
+
+        inset: 0;
+
+        z-index: 3;
+    }
+
+    /* HERITAGE STRIP */
+
+    .heritage-strip {
+        font-size: 10px;
+
+        gap: 22px;
+
+        letter-spacing: 2px;
+
+        padding: 17px 10px;
+
+        margin: 0;
+    }
+
+    /* DESKTOP COLLECTIONS */
+
+    .collections {
+        padding: 65px 5% 75px;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+        font-size: 55px;
+    }
+
+    .section-heading p {
+        font-size: 14px;
+    }
+
+    .eyebrow {
+        font-size: 10px;
+
+        letter-spacing: 4px;
+    }
+
+    /* THREE COLLECTION CARDS PER ROW */
+
+    .collection-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+        gap: 24px;
+    }
+
+    .collection-card {
+        aspect-ratio: 3 / 4;
+    }
+
+    .card-number {
+        width: 35px;
+
+        height: 35px;
+
+        top: 35px;
+
+        font-size: 11px;
+    }
+
+    .card-content {
+        padding: 28px 18px;
+    }
+
+    .card-subtitle {
+        font-size: 10px;
+
+        letter-spacing: 1.5px;
+    }
+
+    .card-content h3 {
+        font-size: clamp(27px, 3vw, 38px);
+    }
+
+    .explore-link {
+        font-size: 11px;
+    }
+
+    /* ABOUT US */
+
+    .brand-message {
+        padding: 55px 20px;
+    }
+
+    .brand-message h2 {
+        font-size: 45px;
+    }
+
+    .brand-message p {
+        font-size: 15px;
+    }
+
+    /* FOOTER */
+
+    footer {
+        padding: 45px 20px;
+    }
+
+    .copyright {
+        font-size: 12px;
+    }
+
+    /* WHATSAPP */
+
+    .whatsapp {
+        width: 55px;
+
+        height: 55px;
+
+        right: 20px;
+
+        bottom: 20px;
+    }
+
+}
+
+/* ==========================================
+   MEDIUM SIZE TABLETS
+========================================== */
+
+@media (min-width: 769px) and (max-width: 950px) {
+
+    .nav-container {
+        padding: 12px 2%;
+    }
+
+    .brand h1 {
+        font-size: 28px;
+    }
+
+    .brand span {
+        letter-spacing: 2px;
+    }
+
+    .nav-links,
+    .nav-links.active {
+        gap: 13px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+
+        transition: none !important;
+    }
+
+}

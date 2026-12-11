@@ -1,0 +1,2154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#651f36">
+
+    <title>Kurtis & Ready to Wear | New Look Suits & Sarees</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Jost:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- ORIGINAL HOMEPAGE CSS AND JAVASCRIPT -->
+
+    <link rel="stylesheet" href="./style.css">
+
+    <script src="./script.js" defer></script>
+
+    <style>
+
+        /* =====================================
+           PAGE COLOURS
+        ===================================== */
+
+        .kr-page {
+            --kr-wine: #651f36;
+            --kr-dark-wine: #451124;
+            --kr-gold: #b79560;
+            --kr-light-gold: #efd3a4;
+            --kr-ivory: #f9f5ee;
+            --kr-white: #ffffff;
+            --kr-text: #292222;
+            --kr-muted: #80736e;
+            --kr-whatsapp: #198754;
+
+            background: var(--kr-ivory);
+            color: var(--kr-text);
+            font-family: 'Jost', sans-serif;
+        }
+
+        /* =====================================
+           ROYAL LANDING PAGE BACKGROUND
+        ===================================== */
+
+        .kr-heading {
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+            padding: 20px;
+
+            background:
+                radial-gradient(
+                    ellipse at top,
+                    #873d52,
+                    transparent 75%
+                ),
+                var(--kr-dark-wine);
+
+            color: var(--kr-light-gold);
+        }
+
+        .kr-heading::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+
+            background-image:
+                repeating-linear-gradient(
+                    45deg,
+                    transparent 0,
+                    transparent 32px,
+                    #b7956010 32px,
+                    #b7956010 33px
+                );
+
+            pointer-events: none;
+        }
+
+        .kr-heading-frame {
+            position: relative;
+            padding: 35px 20px;
+            border: 1px solid #b7956099;
+            outline: 1px solid #b7956044;
+            outline-offset: -7px;
+        }
+
+        .kr-heading-eyebrow {
+            font-size: 11px;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            color: var(--kr-light-gold);
+        }
+
+        .kr-crown {
+            color: var(--kr-gold);
+            font-size: 30px;
+            margin: 15px 0 8px;
+        }
+
+        .kr-heading h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(45px, 7vw, 100px);
+            font-weight: 500;
+            line-height: 1.1;
+            color: #fff1d7;
+        }
+
+        .kr-heading h1 em {
+            font-weight: 400;
+            color: #e7c58d;
+        }
+
+        .kr-divider {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+            margin: 17px auto;
+            color: var(--kr-gold);
+        }
+
+        .kr-divider::before,
+        .kr-divider::after {
+            content: "";
+            height: 1px;
+            width: 65px;
+            background: var(--kr-gold);
+        }
+
+        .kr-divider i {
+            font-size: 9px;
+        }
+
+        .kr-heading p {
+            font-size: 13px;
+            line-height: 1.8;
+            color: #f0dfcc;
+        }
+
+        .kr-heading-tagline {
+            display: block;
+            margin-top: 17px;
+            font-size: 10px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        /* =====================================
+           ANIMATED 30% DISCOUNT BANNER
+        ===================================== */
+
+        .kr-offer-banner {
+            position: relative;
+            overflow: hidden;
+            padding: 14px 0;
+
+            background: linear-gradient(
+                90deg,
+                #b79560,
+                #efd3a4,
+                #b79560
+            );
+
+            border-top: 1px solid #a7834b;
+            border-bottom: 1px solid #a7834b;
+        }
+
+        .kr-offer-track {
+            display: flex;
+            width: max-content;
+            animation: krOfferScroll 20s linear infinite;
+        }
+
+        .kr-offer-group {
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .kr-offer-item {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 0 35px;
+            white-space: nowrap;
+            color: var(--kr-dark-wine);
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .kr-offer-item i {
+            font-size: 10px;
+        }
+
+        @keyframes krOfferScroll {
+
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(-50%);
+            }
+
+        }
+
+        .kr-offer-banner:hover .kr-offer-track,
+        .kr-offer-banner.paused .kr-offer-track {
+            animation-play-state: paused;
+        }
+
+        .kr-offer-pause {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: 0;
+            width: 42px;
+            border: none;
+            border-left: 1px solid var(--kr-gold);
+            background: #e7cc9e;
+            color: var(--kr-dark-wine);
+            cursor: pointer;
+        }
+
+        /* =====================================
+           BREADCRUMB
+        ===================================== */
+
+        .kr-breadcrumb {
+            max-width: 1500px;
+            margin: auto;
+            padding: 20px 5%;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 10px;
+            color: var(--kr-muted);
+            font-size: 12px;
+        }
+
+        .kr-breadcrumb a {
+            color: var(--kr-wine);
+            text-decoration: none;
+        }
+
+        .kr-breadcrumb i {
+            font-size: 9px;
+            color: var(--kr-gold);
+        }
+
+        /* =====================================
+           COLLECTION SECTION
+        ===================================== */
+
+        .kr-products-section {
+            max-width: 1500px;
+            margin: auto;
+            padding: 20px 4% 60px;
+        }
+
+        .kr-section-heading {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .kr-eyebrow {
+            font-size: 11px;
+            color: var(--kr-gold);
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .kr-section-heading h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: clamp(35px, 5vw, 60px);
+            font-weight: 600;
+            color: var(--kr-wine);
+            margin-top: 8px;
+        }
+
+        .kr-section-heading p {
+            font-size: 13px;
+            line-height: 1.8;
+            color: var(--kr-muted);
+        }
+
+        .kr-product-toolbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 16px;
+            margin-bottom: 22px;
+            border-bottom: 1px solid #b7956040;
+            font-size: 13px;
+            color: var(--kr-muted);
+        }
+
+        .kr-product-toolbar strong {
+            color: var(--kr-wine);
+            font-weight: 500;
+        }
+
+        /* =====================================
+           ALL 20 PRODUCT CARDS
+        ===================================== */
+
+        .kr-product-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 24px;
+        }
+
+        .kr-product-card {
+            min-width: 0;
+            overflow: hidden;
+            background: var(--kr-white);
+            border: 1px solid #b7956040;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px #4511240a;
+
+            transition:
+                transform 0.35s,
+                box-shadow 0.35s;
+        }
+
+        .kr-product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 30px #4511241a;
+        }
+
+        /* =====================================
+           PRODUCT IMAGE AREA
+
+           All cards remain visible before
+           uploading product photos.
+        ===================================== */
+
+        .kr-product-image {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 2 / 3;
+            overflow: hidden;
+            background-color: #eee6dc;
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        .kr-product-image.has-image {
+            cursor: zoom-in;
+        }
+
+        /* =====================================
+           SALE AND 30% DISCOUNT BADGES
+        ===================================== */
+
+        .kr-sale-badge {
+            position: absolute;
+            top: 12px;
+            left: 10px;
+            padding: 6px 11px;
+            background: var(--kr-wine);
+            color: var(--kr-white);
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 1px;
+            border-radius: 3px;
+        }
+
+        .kr-discount-badge {
+            position: absolute;
+            top: 12px;
+            right: 10px;
+            padding: 6px 10px;
+            background: var(--kr-light-gold);
+            color: var(--kr-dark-wine);
+            font-size: 11px;
+            font-weight: 700;
+            border-radius: 3px;
+        }
+
+        .kr-zoom-button {
+            display: none;
+            position: absolute;
+            bottom: 12px;
+            right: 12px;
+            width: 35px;
+            height: 35px;
+            place-items: center;
+            border-radius: 50%;
+            border: none;
+            background: #ffffffeb;
+            color: var(--kr-wine);
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .has-image .kr-zoom-button {
+            display: grid;
+        }
+
+        /* =====================================
+           PRODUCT DETAILS
+        ===================================== */
+
+        .kr-product-details {
+            padding: 17px 14px;
+        }
+
+        .kr-product-code {
+            display: block;
+            color: var(--kr-muted);
+            font-size: 10px;
+            letter-spacing: 1.5px;
+        }
+
+        .kr-product-name {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 23px;
+            line-height: 1.2;
+            font-weight: 700;
+            color: var(--kr-wine);
+            margin: 7px 0 12px;
+        }
+
+        .kr-price-row {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 9px;
+            margin-bottom: 15px;
+        }
+
+        .kr-current-price {
+            color: var(--kr-wine);
+            font-size: 20px;
+            font-weight: 600;
+        }
+
+        .kr-old-price {
+            color: var(--kr-muted);
+            font-size: 13px;
+            text-decoration: line-through;
+        }
+
+        /* =====================================
+           BUY VIA WHATSAPP BUTTON
+        ===================================== */
+
+        .kr-buy-button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 12px 6px;
+            border-radius: 6px;
+            background: var(--kr-whatsapp);
+            color: white;
+            font-size: 12px;
+            font-weight: 500;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .kr-buy-button:hover {
+            background: #116b41;
+            color: white;
+        }
+
+        .kr-buy-button i {
+            font-size: 18px;
+        }
+
+        /* =====================================
+           CUSTOMER ASSISTANCE
+        ===================================== */
+
+        .kr-assistance {
+            background: #eee4d6;
+            text-align: center;
+            padding: 45px 20px;
+            border-top: 1px solid #b7956040;
+        }
+
+        .kr-assistance > i {
+            color: var(--kr-gold);
+            font-size: 27px;
+            margin-bottom: 12px;
+        }
+
+        .kr-assistance h2 {
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--kr-wine);
+            font-size: 40px;
+            font-weight: 600;
+        }
+
+        .kr-assistance p {
+            max-width: 550px;
+            margin: 12px auto 22px;
+            color: var(--kr-muted);
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        .kr-assistance-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 13px 26px;
+            background: var(--kr-whatsapp);
+            color: white;
+            border-radius: 5px;
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        .kr-assistance-button i {
+            font-size: 21px;
+        }
+
+        /* =====================================
+           FOOTER
+        ===================================== */
+
+        .kr-footer {
+            background: var(--kr-dark-wine);
+            color: var(--kr-light-gold);
+            text-align: center;
+            padding: 40px 15px 25px;
+        }
+
+        .kr-footer h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 36px;
+            letter-spacing: 4px;
+        }
+
+        .kr-footer-subtitle {
+            font-size: 10px;
+            letter-spacing: 4px;
+        }
+
+        .kr-footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 24px;
+            margin: 25px 0;
+            font-size: 13px;
+        }
+
+        .kr-footer-links a {
+            color: var(--kr-light-gold);
+            text-decoration: none;
+        }
+
+        .kr-social-links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            font-size: 23px;
+            margin-bottom: 25px;
+        }
+
+        .kr-social-links a {
+            color: var(--kr-light-gold);
+        }
+
+        .kr-copyright {
+            border-top: 1px solid #b7956040;
+            padding-top: 20px;
+            font-size: 11px;
+        }
+
+        /* =====================================
+           FLOATING WHATSAPP
+        ===================================== */
+
+        .kr-floating-whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 55px;
+            height: 55px;
+            display: grid;
+            place-items: center;
+            background: #25d366;
+            color: white;
+            border-radius: 50%;
+            font-size: 30px;
+            z-index: 90;
+            box-shadow: 0 5px 20px #00000030;
+            text-decoration: none;
+        }
+
+        /* =====================================
+           FULLSCREEN IMAGE PREVIEW
+        ===================================== */
+
+        .kr-image-modal {
+            position: fixed;
+            inset: 0;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            max-width: none;
+            max-height: none;
+            border: none;
+            background: #101010;
+            color: white;
+        }
+
+        .kr-image-modal[open] {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .kr-image-modal::backdrop {
+            background: #000000;
+        }
+
+        .kr-modal-toolbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            padding: 15px;
+        }
+
+        .kr-modal-title {
+            font-size: 14px;
+        }
+
+        .kr-modal-controls {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .kr-modal-controls button {
+            min-width: 36px;
+            height: 36px;
+            padding: 0 10px;
+            border: 1px solid #777;
+            border-radius: 5px;
+            background: #292929;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .kr-modal-image-area {
+            flex: 1;
+            min-height: 0;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            touch-action: none;
+        }
+
+        .kr-modal-image-area img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+            transform-origin: center;
+            user-select: none;
+            -webkit-user-drag: none;
+            cursor: grab;
+        }
+
+        .kr-zoom-instruction {
+            text-align: center;
+            color: #bbbbbb;
+            font-size: 12px;
+            padding: 14px;
+        }
+
+        /* =====================================
+           TABLET RESPONSIVE
+        ===================================== */
+
+        @media (max-width: 1024px) {
+
+            .kr-product-grid {
+                grid-template-columns:
+                    repeat(3, minmax(0, 1fr));
+                gap: 18px;
+            }
+
+        }
+
+        /* =====================================
+           MOBILE RESPONSIVE
+
+           Original style.css handles navbar.
+        ===================================== */
+
+        @media (max-width: 768px) {
+
+            .kr-heading {
+                padding: 12px 10px;
+            }
+
+            .kr-heading-frame {
+                padding: 25px 10px;
+            }
+
+            .kr-heading-eyebrow {
+                font-size: 9px;
+                letter-spacing: 3px;
+            }
+
+            .kr-crown {
+                font-size: 25px;
+            }
+
+            .kr-heading h1 {
+                font-size: 43px;
+            }
+
+            .kr-heading p {
+                font-size: 11px;
+            }
+
+            .kr-heading-tagline {
+                font-size: 8px;
+                letter-spacing: 2px;
+            }
+
+            .kr-offer-item {
+                font-size: 10px;
+                letter-spacing: 1px;
+                padding: 0 22px;
+            }
+
+            .kr-breadcrumb {
+                padding: 17px 4%;
+                font-size: 10px;
+            }
+
+            .kr-products-section {
+                padding: 15px 3% 40px;
+            }
+
+            .kr-section-heading {
+                margin-bottom: 25px;
+            }
+
+            .kr-section-heading h2 {
+                font-size: 36px;
+            }
+
+            .kr-section-heading p {
+                font-size: 11px;
+            }
+
+            .kr-product-toolbar {
+                font-size: 11px;
+                margin-bottom: 15px;
+            }
+
+            .kr-product-grid {
+                grid-template-columns:
+                    repeat(2, minmax(0, 1fr));
+                gap: 12px;
+            }
+
+            .kr-product-card {
+                border-radius: 9px;
+            }
+
+            .kr-product-details {
+                padding: 12px 9px;
+            }
+
+            .kr-product-code {
+                font-size: 9px;
+            }
+
+            .kr-product-name {
+                font-size: 19px;
+            }
+
+            .kr-current-price {
+                font-size: 16px;
+            }
+
+            .kr-old-price {
+                font-size: 11px;
+            }
+
+            .kr-sale-badge {
+                top: 8px;
+                left: 6px;
+                padding: 5px 7px;
+                font-size: 9px;
+            }
+
+            .kr-discount-badge {
+                top: 8px;
+                right: 6px;
+                padding: 5px 7px;
+                font-size: 9px;
+            }
+
+            .kr-buy-button {
+                padding: 11px 3px;
+                font-size: 10px;
+                gap: 5px;
+            }
+
+            .kr-buy-button i {
+                font-size: 15px;
+            }
+
+            .kr-assistance h2 {
+                font-size: 32px;
+            }
+
+            .kr-floating-whatsapp {
+                width: 48px;
+                height: 48px;
+                bottom: 14px;
+                right: 14px;
+                font-size: 26px;
+            }
+
+            .kr-modal-title {
+                font-size: 11px;
+            }
+
+            .kr-modal-controls {
+                gap: 5px;
+            }
+
+            .kr-modal-controls button {
+                min-width: 30px;
+                padding: 0 6px;
+                font-size: 13px;
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .kr-offer-track {
+                animation: none;
+            }
+
+            .kr-product-card {
+                transition: none;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body class="kr-page">
+
+    <!-- ORIGINAL ANNOUNCEMENT BAR -->
+
+    <div class="announcement">
+
+        Timeless Fashion ✦ Beautifully You
+
+    </div>
+
+    <!-- =====================================
+         ORIGINAL HOMEPAGE NAVIGATION
+    ====================================== -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <!-- HAMBURGER MENU -->
+
+            <button type="button"
+                    class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <!-- BRAND LOGO -->
+
+            <a href="./index.html" class="brand">
+
+                <h1>NEW LOOK</h1>
+
+                <span>SUITS &amp; SAREES</span>
+
+            </a>
+
+            <!-- NAVIGATION LINKS -->
+
+            <nav class="nav-links" id="navLinks">
+
+                <a href="./index.html">
+                    Home
+                </a>
+
+                <a href="./index.html#collections">
+                    Collections
+                </a>
+
+                <a href="./bridal.html">
+                    Bridal Wear
+                </a>
+
+                <a href="./index.html#about">
+                    About Us
+                </a>
+
+                <a href="./index.html#contact">
+                    Contact Us
+                </a>
+
+            </nav>
+
+            <!-- SHOPPING ICON -->
+
+            <div class="nav-icons">
+
+                <a href="./index.html#collections"
+                   aria-label="Browse collections">
+
+                    <i class="fa-solid fa-bag-shopping"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- MOBILE MENU OVERLAY -->
+
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <main>
+
+        <!-- =================================
+             ROYAL LANDING PAGE
+        ================================== -->
+
+        <section class="kr-heading">
+
+            <div class="kr-heading-frame">
+
+                <span class="kr-heading-eyebrow">
+
+                    The Royal Collection
+
+                </span>
+
+                <div class="kr-crown">
+
+                    <i class="fa-solid fa-crown"></i>
+
+                </div>
+
+                <h1>
+
+                    Kurtis <em>&amp; Ready to Wear</em>
+
+                </h1>
+
+                <div class="kr-divider">
+
+                    <i class="fa-solid fa-diamond"></i>
+
+                </div>
+
+                <p>
+
+                    Effortless elegance for every day.
+                    Discover beautiful kurtis and stylish
+                    ready-to-wear outfits designed for
+                    comfort and timeless sophistication.
+
+                </p>
+
+                <span class="kr-heading-tagline">
+
+                    Comfort • Style • Elegance
+
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             ANIMATED 30% DISCOUNT BANNER
+        ================================== -->
+
+        <section class="kr-offer-banner"
+                 id="krOfferBanner"
+                 aria-label="Collection offers">
+
+            <div class="kr-offer-track"
+                 id="krOfferTrack">
+            </div>
+
+            <button class="kr-offer-pause"
+                    id="krOfferPause"
+                    type="button"
+                    aria-label="Pause offer animation"
+                    aria-pressed="false">
+
+                <i class="fa-solid fa-pause"></i>
+
+            </button>
+
+        </section>
+
+        <!-- BREADCRUMB -->
+
+        <div class="kr-breadcrumb">
+
+            <a href="./index.html">
+                Home
+            </a>
+
+            <i class="fa-solid fa-angle-right"></i>
+
+            <a href="./index.html#collections">
+                Collections
+            </a>
+
+            <i class="fa-solid fa-angle-right"></i>
+
+            <span>
+                Kurtis &amp; Ready to Wear
+            </span>
+
+        </div>
+
+        <!-- =================================
+             PRODUCT COLLECTION
+        ================================== -->
+
+        <section class="kr-products-section"
+                 id="products">
+
+            <div class="kr-section-heading">
+
+                <span class="kr-eyebrow">
+
+                    Exclusively For You
+
+                </span>
+
+                <h2>
+
+                    The Everyday Elegance Edit
+
+                </h2>
+
+                <div class="kr-divider">
+
+                    <i class="fa-solid fa-diamond"></i>
+
+                </div>
+
+                <p>
+
+                    Beautiful designs, effortless comfort
+                    and elegant fashion for every occasion.
+
+                </p>
+
+            </div>
+
+            <div class="kr-product-toolbar">
+
+                <span id="krProductCount">
+
+                    Showing 20 Products
+
+                </span>
+
+                <strong>
+
+                    Exclusive Collection
+
+                </strong>
+
+            </div>
+
+            <div class="kr-product-grid"
+                 id="krProductGrid">
+
+                <!--
+                    ALL 20 PRODUCT CARDS
+                    GENERATED BY JAVASCRIPT
+                -->
+
+            </div>
+
+        </section>
+
+        <!-- CUSTOMER ASSISTANCE -->
+
+        <section class="kr-assistance">
+
+            <i class="fa-solid fa-crown"></i>
+
+            <h2>
+
+                Find Your Perfect Everyday Look
+
+            </h2>
+
+            <p>
+
+                Need help choosing your favourite kurti
+                or ready-to-wear outfit? Connect with us
+                for personalised assistance, size details,
+                product availability and order enquiries.
+
+            </p>
+
+            <a href="#"
+               class="kr-assistance-button whatsapp-contact"
+               id="krAssistanceWhatsApp">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+                Chat With Us
+
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer class="kr-footer">
+
+        <h2>
+
+            NEW LOOK
+
+        </h2>
+
+        <span class="kr-footer-subtitle">
+
+            SUITS &amp; SAREES
+
+        </span>
+
+        <div class="kr-footer-links">
+
+            <a href="./index.html">
+                Home
+            </a>
+
+            <a href="./index.html#collections">
+                Collections
+            </a>
+
+            <a href="./bridal.html">
+                Bridal Wear
+            </a>
+
+            <a href="./index.html#about">
+                About Us
+            </a>
+
+            <a href="./index.html#contact">
+                Contact Us
+            </a>
+
+        </div>
+
+        <div class="kr-social-links">
+
+            <a href="https://www.instagram.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Instagram">
+
+                <i class="fa-brands fa-instagram"></i>
+
+            </a>
+
+            <a href="#"
+               id="krFooterWhatsApp"
+               class="whatsapp-contact"
+               aria-label="WhatsApp">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+            </a>
+
+        </div>
+
+        <div class="kr-copyright">
+
+            &copy; <span id="krYear"></span>
+
+            New Look Suits &amp; Sarees.
+            All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+
+    <a href="#"
+       class="kr-floating-whatsapp whatsapp-contact"
+       id="krFloatingWhatsApp"
+       aria-label="Chat on WhatsApp">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+    <!-- =====================================
+         FULLSCREEN IMAGE PREVIEW
+    ====================================== -->
+
+    <dialog class="kr-image-modal"
+            id="krImageModal"
+            aria-labelledby="krModalTitle">
+
+        <div class="kr-modal-toolbar">
+
+            <span class="kr-modal-title"
+                  id="krModalTitle">
+
+                Product Preview
+
+            </span>
+
+            <div class="kr-modal-controls">
+
+                <button type="button"
+                        id="krZoomOut"
+                        aria-label="Zoom out">
+
+                    −
+
+                </button>
+
+                <button type="button"
+                        id="krZoomIn"
+                        aria-label="Zoom in">
+
+                    +
+
+                </button>
+
+                <button type="button"
+                        id="krResetZoom">
+
+                    Reset
+
+                </button>
+
+                <button type="button"
+                        id="krCloseModal"
+                        aria-label="Close image preview">
+
+                    <i class="fa-solid fa-xmark"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="kr-modal-image-area"
+             id="krModalImageArea">
+
+            <img id="krModalImage"
+                 alt="Product preview"
+                 draggable="false">
+
+        </div>
+
+        <div class="kr-zoom-instruction">
+
+            Pinch or scroll to zoom • Drag to move
+
+        </div>
+
+    </dialog>
+
+    <!-- =====================================
+         KURTIS AND READY TO WEAR JAVASCRIPT
+
+         Original script.js controls navbar.
+    ====================================== -->
+
+    <script>
+
+        (() => {
+
+            "use strict";
+
+            /* =================================
+               WHATSAPP NUMBER
+            ================================== */
+
+            const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+
+            /* =================================
+               DISCOUNT SETTINGS
+            ================================== */
+
+            const DISCOUNT = 30;
+
+            const SALE_OFFER =
+                `FLAT ${DISCOUNT}% OFF ON KURTIS & READY TO WEAR COLLECTION`;
+
+            /* =================================
+               ALL 20 PRODUCTS
+
+               First 10 cards are kurtis.
+               Next 10 cards are ready to wear.
+
+               Edit names and prices later.
+            ================================== */
+
+            const products = [
+
+                {
+                    id: 1,
+                    code: "NL-KR001",
+                    name: "Designer Kurti 01",
+                    oldPrice: 1500,
+                    image: "kr1-1.jpg"
+                },
+
+                {
+                    id: 2,
+                    code: "NL-KR002",
+                    name: "Designer Kurti 02",
+                    oldPrice: 2000,
+                    image: "kr2-1.jpg"
+                },
+
+                {
+                    id: 3,
+                    code: "NL-KR003",
+                    name: "Designer Kurti 03",
+                    oldPrice: 2500,
+                    image: "kr3-1.jpg"
+                },
+
+                {
+                    id: 4,
+                    code: "NL-KR004",
+                    name: "Designer Kurti 04",
+                    oldPrice: 1800,
+                    image: "kr4-1.jpg"
+                },
+
+                {
+                    id: 5,
+                    code: "NL-KR005",
+                    name: "Designer Kurti 05",
+                    oldPrice: 3000,
+                    image: "kr5-1.jpg"
+                },
+
+                {
+                    id: 6,
+                    code: "NL-KR006",
+                    name: "Designer Kurti 06",
+                    oldPrice: 2200,
+                    image: "kr6-1.jpg"
+                },
+
+                {
+                    id: 7,
+                    code: "NL-KR007",
+                    name: "Designer Kurti 07",
+                    oldPrice: 2800,
+                    image: "kr7-1.jpg"
+                },
+
+                {
+                    id: 8,
+                    code: "NL-KR008",
+                    name: "Designer Kurti 08",
+                    oldPrice: 3500,
+                    image: "kr8-1.jpg"
+                },
+
+                {
+                    id: 9,
+                    code: "NL-KR009",
+                    name: "Designer Kurti 09",
+                    oldPrice: 4000,
+                    image: "kr9-1.jpg"
+                },
+
+                {
+                    id: 10,
+                    code: "NL-KR010",
+                    name: "Designer Kurti 10",
+                    oldPrice: 3200,
+                    image: "kr10-1.jpg"
+                },
+
+                {
+                    id: 11,
+                    code: "NL-KR011",
+                    name: "Ready to Wear 01",
+                    oldPrice: 3500,
+                    image: "kr11-1.jpg"
+                },
+
+                {
+                    id: 12,
+                    code: "NL-KR012",
+                    name: "Ready to Wear 02",
+                    oldPrice: 4000,
+                    image: "kr12-1.jpg"
+                },
+
+                {
+                    id: 13,
+                    code: "NL-KR013",
+                    name: "Ready to Wear 03",
+                    oldPrice: 4500,
+                    image: "kr13-1.jpg"
+                },
+
+                {
+                    id: 14,
+                    code: "NL-KR014",
+                    name: "Ready to Wear 04",
+                    oldPrice: 5000,
+                    image: "kr14-1.jpg"
+                },
+
+                {
+                    id: 15,
+                    code: "NL-KR015",
+                    name: "Ready to Wear 05",
+                    oldPrice: 5500,
+                    image: "kr15-1.jpg"
+                },
+
+                {
+                    id: 16,
+                    code: "NL-KR016",
+                    name: "Ready to Wear 06",
+                    oldPrice: 6000,
+                    image: "kr16-1.jpg"
+                },
+
+                {
+                    id: 17,
+                    code: "NL-KR017",
+                    name: "Ready to Wear 07",
+                    oldPrice: 6500,
+                    image: "kr17-1.jpg"
+                },
+
+                {
+                    id: 18,
+                    code: "NL-KR018",
+                    name: "Ready to Wear 08",
+                    oldPrice: 7000,
+                    image: "kr18-1.jpg"
+                },
+
+                {
+                    id: 19,
+                    code: "NL-KR019",
+                    name: "Ready to Wear 09",
+                    oldPrice: 7500,
+                    image: "kr19-1.jpg"
+                },
+
+                {
+                    id: 20,
+                    code: "NL-KR020",
+                    name: "Ready to Wear 10",
+                    oldPrice: 8000,
+                    image: "kr20-1.jpg"
+                }
+
+            ];
+
+            /* =================================
+               FORMAT PRICE
+            ================================== */
+
+            function formatPrice(price) {
+
+                return "₹" +
+                    price.toLocaleString("en-IN");
+
+            }
+
+            /* =================================
+               CREATE WHATSAPP LINK
+            ================================== */
+
+            function whatsappLink(message) {
+
+                return "https://wa.me/" +
+                    WHATSAPP_NUMBER +
+                    "?text=" +
+                    encodeURIComponent(message);
+
+            }
+
+            /* =================================
+               FULLSCREEN IMAGE ZOOM
+            ================================== */
+
+            const imageModal =
+                document.getElementById("krImageModal");
+
+            const modalImage =
+                document.getElementById("krModalImage");
+
+            const modalImageArea =
+                document.getElementById("krModalImageArea");
+
+            const modalTitle =
+                document.getElementById("krModalTitle");
+
+            let scale = 1;
+            let positionX = 0;
+            let positionY = 0;
+            let lastX = 0;
+            let lastY = 0;
+            let previousDistance = 0;
+            let previousOverflow = "";
+            let previousFocus = null;
+
+            const pointers = new Map();
+
+            function updateTransform() {
+
+                modalImage.style.transform =
+                    `translate(${positionX}px, ${positionY}px)
+                     scale(${scale})`;
+
+            }
+
+            function resetImage() {
+
+                scale = 1;
+                positionX = 0;
+                positionY = 0;
+
+                updateTransform();
+
+            }
+
+            function changeZoom(amount) {
+
+                scale = Math.max(
+                    1,
+                    Math.min(4, scale + amount)
+                );
+
+                if (scale === 1) {
+                    positionX = 0;
+                    positionY = 0;
+                }
+
+                updateTransform();
+
+            }
+
+            function openImage(src, title) {
+
+                if (imageModal.open) {
+                    return;
+                }
+
+                previousFocus =
+                    document.activeElement;
+
+                previousOverflow =
+                    document.body.style.overflow;
+
+                modalImage.src = src;
+                modalImage.alt = title;
+                modalTitle.textContent = title;
+
+                resetImage();
+
+                imageModal.showModal();
+
+                document.body.style.overflow =
+                    "hidden";
+
+            }
+
+            function closeImage() {
+
+                imageModal.close();
+
+            }
+
+            imageModal.addEventListener(
+                "close",
+                function() {
+
+                    document.body.style.overflow =
+                        previousOverflow;
+
+                    pointers.clear();
+
+                    previousDistance = 0;
+
+                    resetImage();
+
+                    if (previousFocus) {
+                        previousFocus.focus();
+                    }
+
+                }
+            );
+
+            document.getElementById("krCloseModal")
+                .addEventListener("click", closeImage);
+
+            document.getElementById("krZoomIn")
+                .addEventListener("click", function() {
+
+                    changeZoom(0.5);
+
+                });
+
+            document.getElementById("krZoomOut")
+                .addEventListener("click", function() {
+
+                    changeZoom(-0.5);
+
+                });
+
+            document.getElementById("krResetZoom")
+                .addEventListener("click", resetImage);
+
+            /* MOUSE WHEEL ZOOM */
+
+            modalImageArea.addEventListener(
+                "wheel",
+                function(event) {
+
+                    event.preventDefault();
+
+                    changeZoom(
+                        event.deltaY < 0
+                            ? 0.25
+                            : -0.25
+                    );
+
+                },
+                { passive: false }
+            );
+
+            /* DOUBLE CLICK ZOOM */
+
+            modalImageArea.addEventListener(
+                "dblclick",
+                function() {
+
+                    if (scale > 1) {
+                        resetImage();
+                    } else {
+                        changeZoom(1);
+                    }
+
+                }
+            );
+
+            /* TOUCH PINCH AND DRAG */
+
+            modalImageArea.addEventListener(
+                "pointerdown",
+                function(event) {
+
+                    pointers.set(event.pointerId, {
+                        x: event.clientX,
+                        y: event.clientY
+                    });
+
+                    modalImageArea.setPointerCapture(
+                        event.pointerId
+                    );
+
+                    lastX = event.clientX;
+                    lastY = event.clientY;
+                    previousDistance = 0;
+
+                }
+            );
+
+            modalImageArea.addEventListener(
+                "pointermove",
+                function(event) {
+
+                    if (!pointers.has(event.pointerId)) {
+                        return;
+                    }
+
+                    pointers.set(event.pointerId, {
+                        x: event.clientX,
+                        y: event.clientY
+                    });
+
+                    if (pointers.size === 2) {
+
+                        const points =
+                            Array.from(pointers.values());
+
+                        const distance = Math.hypot(
+                            points[0].x - points[1].x,
+                            points[0].y - points[1].y
+                        );
+
+                        if (previousDistance > 0) {
+
+                            scale = Math.max(
+                                1,
+                                Math.min(
+                                    4,
+                                    scale *
+                                    distance /
+                                    previousDistance
+                                )
+                            );
+
+                            if (scale === 1) {
+                                positionX = 0;
+                                positionY = 0;
+                            }
+
+                            updateTransform();
+
+                        }
+
+                        previousDistance = distance;
+
+                    } else if (
+                        pointers.size === 1 &&
+                        scale > 1
+                    ) {
+
+                        positionX +=
+                            event.clientX - lastX;
+
+                        positionY +=
+                            event.clientY - lastY;
+
+                        updateTransform();
+
+                    }
+
+                    lastX = event.clientX;
+                    lastY = event.clientY;
+
+                }
+            );
+
+            function endPointer(event) {
+
+                pointers.delete(event.pointerId);
+
+                previousDistance = 0;
+
+                if (pointers.size === 1) {
+
+                    const point =
+                        Array.from(pointers.values())[0];
+
+                    lastX = point.x;
+                    lastY = point.y;
+
+                }
+
+            }
+
+            modalImageArea.addEventListener(
+                "pointerup",
+                endPointer
+            );
+
+            modalImageArea.addEventListener(
+                "pointercancel",
+                endPointer
+            );
+
+            /* =================================
+               GENERATE ALL 20 PRODUCT CARDS
+            ================================== */
+
+            const productGrid =
+                document.getElementById("krProductGrid");
+
+            products.forEach(product => {
+
+                /* AUTOMATIC 30% DISCOUNT */
+
+                const salePrice = Math.round(
+                    product.oldPrice *
+                    (100 - DISCOUNT) / 100
+                );
+
+                const imagePath =
+                    "./images/kurtis-ready-to-wear/" +
+                    product.image;
+
+                const message =
+
+                    "Hello New Look Suits & Sarees!\n\n" +
+
+                    "I am interested in this product.\n\n" +
+
+                    "Collection: Kurtis & Ready to Wear\n" +
+
+                    "Product: " + product.name + "\n" +
+
+                    "Product Code: " + product.code + "\n" +
+
+                    "Price: " + formatPrice(salePrice) + "\n\n" +
+
+                    "Please confirm availability and sizes.";
+
+                const card =
+                    document.createElement("article");
+
+                card.className = "kr-product-card";
+
+                card.innerHTML = `
+
+                    <div class="kr-product-image">
+
+                        <span class="kr-sale-badge">
+
+                            SALE
+
+                        </span>
+
+                        <span class="kr-discount-badge">
+
+                            ${DISCOUNT}% OFF
+
+                        </span>
+
+                        <button class="kr-zoom-button"
+                                type="button"
+                                aria-label="Preview product">
+
+                            <i class="fa-solid fa-magnifying-glass-plus"></i>
+
+                        </button>
+
+                    </div>
+
+                    <div class="kr-product-details">
+
+                        <span class="kr-product-code">
+
+                            ${product.code}
+
+                        </span>
+
+                        <h3 class="kr-product-name">
+
+                            ${product.name}
+
+                        </h3>
+
+                        <div class="kr-price-row">
+
+                            <span class="kr-current-price">
+
+                                ${formatPrice(salePrice)}
+
+                            </span>
+
+                            <span class="kr-old-price">
+
+                                ${formatPrice(product.oldPrice)}
+
+                            </span>
+
+                        </div>
+
+                        <a class="kr-buy-button whatsapp-contact"
+                           href="${whatsappLink(message)}"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <i class="fa-brands fa-whatsapp"></i>
+
+                            Buy via WhatsApp
+
+                        </a>
+
+                    </div>
+
+                `;
+
+                productGrid.appendChild(card);
+
+                const imageArea =
+                    card.querySelector(".kr-product-image");
+
+                const zoomButton =
+                    card.querySelector(".kr-zoom-button");
+
+                /* =============================
+                   LOAD PHOTO ONLY IF IT EXISTS
+
+                   All 20 cards remain visible
+                   without product photos.
+                ============================== */
+
+                const imageCheck = new Image();
+
+                imageCheck.onload = function() {
+
+                    imageArea.style.backgroundImage =
+                        `url("${imagePath}")`;
+
+                    imageArea.classList.add("has-image");
+
+                    imageArea.addEventListener(
+                        "click",
+                        function() {
+
+                            openImage(
+                                imagePath,
+                                product.name
+                            );
+
+                        }
+                    );
+
+                    zoomButton.addEventListener(
+                        "click",
+                        function(event) {
+
+                            event.stopPropagation();
+
+                            openImage(
+                                imagePath,
+                                product.name
+                            );
+
+                        }
+                    );
+
+                };
+
+                imageCheck.onerror = function() {
+
+                    imageArea.style.backgroundImage =
+                        "none";
+
+                };
+
+                imageCheck.src = imagePath;
+
+            });
+
+            document.getElementById("krProductCount")
+                .textContent =
+                "Showing " +
+                products.length +
+                " Products";
+
+            /* =================================
+               ANIMATED 30% DISCOUNT BANNER
+            ================================== */
+
+            const offerBanner =
+                document.getElementById("krOfferBanner");
+
+            const offerTrack =
+                document.getElementById("krOfferTrack");
+
+            const offerPause =
+                document.getElementById("krOfferPause");
+
+            const offerMessages = [
+
+                SALE_OFFER,
+
+                "EXCLUSIVE EVERYDAY COLLECTION",
+
+                SALE_OFFER
+
+            ];
+
+            function createOfferGroup(hidden) {
+
+                const group =
+                    document.createElement("div");
+
+                group.className = "kr-offer-group";
+
+                if (hidden) {
+
+                    group.setAttribute(
+                        "aria-hidden",
+                        "true"
+                    );
+
+                }
+
+                offerMessages.forEach(message => {
+
+                    const item =
+                        document.createElement("span");
+
+                    item.className = "kr-offer-item";
+
+                    item.innerHTML =
+                        '<i class="fa-solid fa-diamond"></i>';
+
+                    item.appendChild(
+                        document.createTextNode(message)
+                    );
+
+                    group.appendChild(item);
+
+                });
+
+                return group;
+
+            }
+
+            offerTrack.appendChild(
+                createOfferGroup(false)
+            );
+
+            offerTrack.appendChild(
+                createOfferGroup(true)
+            );
+
+            offerPause.addEventListener(
+                "click",
+                function() {
+
+                    const paused =
+                        offerBanner.classList.toggle(
+                            "paused"
+                        );
+
+                    offerPause.innerHTML = paused
+
+                        ? '<i class="fa-solid fa-play"></i>'
+
+                        : '<i class="fa-solid fa-pause"></i>';
+
+                    offerPause.setAttribute(
+                        "aria-label",
+                        paused
+                            ? "Play offer animation"
+                            : "Pause offer animation"
+                    );
+
+                    offerPause.setAttribute(
+                        "aria-pressed",
+                        String(paused)
+                    );
+
+                }
+            );
+
+            /* =================================
+               GENERAL WHATSAPP BUTTONS
+            ================================== */
+
+            const generalMessage =
+
+                "Hello New Look Suits & Sarees! " +
+
+                "I would like to know more about your " +
+
+                "Kurtis & Ready to Wear collection.";
+
+            [
+
+                "krAssistanceWhatsApp",
+
+                "krFooterWhatsApp",
+
+                "krFloatingWhatsApp"
+
+            ].forEach(id => {
+
+                const link =
+                    document.getElementById(id);
+
+                link.href =
+                    whatsappLink(generalMessage);
+
+                link.target = "_blank";
+
+                link.rel = "noopener noreferrer";
+
+            });
+
+            /* =================================
+               AUTOMATIC COPYRIGHT YEAR
+            ================================== */
+
+            document.getElementById("krYear")
+                .textContent =
+                new Date().getFullYear();
+
+        })();
+
+    </script>
+
+</body>
+
+</html>

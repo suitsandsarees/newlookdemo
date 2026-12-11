@@ -1,0 +1,2257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#651f36">
+
+    <meta name="description"
+          content="Visit New Look Suits & Sarees. Discover our store, meet our founder, explore our collections and find directions to our shop.">
+
+    <title>Shop Details & Location | New Look Suits & Sarees</title>
+
+    <!-- GOOGLE FONTS -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- FONT AWESOME -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- MAIN WEBSITE CSS AND JAVASCRIPT -->
+
+    <link rel="stylesheet" href="./style.css">
+
+    <script src="./script.js" defer></script>
+
+    <!-- SHOP DETAILS PAGE CSS -->
+
+    <style>
+
+        .sd-page {
+            --sd-wine: #651f36;
+            --sd-dark: #451124;
+            --sd-gold: #b79560;
+            --sd-light-gold: #efd3a4;
+            --sd-ivory: #f9f5ee;
+            --sd-muted: #80736e;
+            --sd-text: #292222;
+
+            background: var(--sd-ivory);
+            color: var(--sd-text);
+            font-family: "Jost", sans-serif;
+        }
+
+        /* ROYAL PAGE HEADING */
+
+        .sd-heading {
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+            padding: 20px;
+            color: var(--sd-light-gold);
+            background:
+                radial-gradient(
+                    ellipse at top,
+                    #873d52,
+                    transparent 75%
+                ),
+                var(--sd-dark);
+        }
+
+        .sd-heading::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background: repeating-linear-gradient(
+                45deg,
+                transparent 0,
+                transparent 32px,
+                #b7956010 32px,
+                #b7956010 33px
+            );
+        }
+
+        .sd-heading-frame {
+            position: relative;
+            border: 1px solid #b7956099;
+            outline: 1px solid #b7956044;
+            outline-offset: -7px;
+            padding: 40px 20px;
+        }
+
+        .sd-heading-eyebrow {
+            font-size: 10px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+        }
+
+        .sd-crown {
+            display: block;
+            color: var(--sd-gold);
+            font-size: 32px;
+            margin: 20px 0 12px;
+        }
+
+        .sd-heading h1 {
+            font-family: "Cormorant Garamond", serif;
+            font-size: clamp(45px, 7vw, 95px);
+            font-weight: 500;
+            line-height: 1.05;
+            color: #fff1d7;
+        }
+
+        .sd-heading h1 em {
+            color: #e7c58d;
+            font-weight: 400;
+        }
+
+        .sd-heading p {
+            max-width: 650px;
+            margin: auto;
+            color: #f0dfcc;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .sd-tagline {
+            display: block;
+            margin-top: 20px;
+            font-size: 10px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        /* GOLD ORNAMENT */
+
+        .sd-divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            color: var(--sd-gold);
+            margin: 18px auto;
+        }
+
+        .sd-divider::before,
+        .sd-divider::after {
+            content: "";
+            width: 65px;
+            height: 1px;
+            background: var(--sd-gold);
+        }
+
+        .sd-divider i {
+            font-size: 9px;
+        }
+
+        /* BREADCRUMB */
+
+        .sd-breadcrumb {
+            max-width: 1400px;
+            margin: auto;
+            padding: 22px 5%;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            font-size: 12px;
+            color: var(--sd-muted);
+        }
+
+        .sd-breadcrumb a {
+            color: var(--sd-wine);
+            text-decoration: none;
+        }
+
+        .sd-breadcrumb i {
+            color: var(--sd-gold);
+            font-size: 9px;
+        }
+
+        /* COMMON SECTION DESIGN */
+
+        .sd-section {
+            max-width: 1300px;
+            margin: auto;
+            padding: 55px 5%;
+        }
+
+        .sd-section-heading {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .sd-eyebrow {
+            display: block;
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: #92713e;
+        }
+
+        .sd-section-heading h2 {
+            font-family: "Cormorant Garamond", serif;
+            font-size: clamp(38px, 5vw, 60px);
+            font-weight: 600;
+            line-height: 1.1;
+            color: var(--sd-wine);
+            margin: 12px 0;
+        }
+
+        .sd-section-heading p {
+            max-width: 650px;
+            margin: auto;
+            font-size: 14px;
+            line-height: 1.9;
+            color: var(--sd-muted);
+        }
+
+        /* SHOP EXTERIOR PHOTO */
+
+        .sd-store-layout {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 45px;
+            align-items: center;
+        }
+
+        .sd-store-photo {
+            position: relative;
+            overflow: hidden;
+            aspect-ratio: 4 / 3;
+            border: 1px solid #b7956066;
+            border-radius: 12px;
+            background: #eee5d8;
+            box-shadow: 0 12px 35px #45112412;
+        }
+
+        .sd-photo-placeholder {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            text-align: center;
+            padding: 20px;
+            color: #92713e;
+        }
+
+        .sd-photo-placeholder i {
+            font-size: 48px;
+        }
+
+        .sd-photo-placeholder span {
+            font-size: 13px;
+            letter-spacing: 1px;
+        }
+
+        .sd-store-photo img,
+        .sd-owner-photo img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: none;
+        }
+
+        .sd-store-photo.has-image img,
+        .sd-owner-photo.has-image img {
+            display: block;
+        }
+
+        .sd-store-photo.has-image .sd-photo-placeholder,
+        .sd-owner-photo.has-image .sd-photo-placeholder {
+            display: none;
+        }
+
+        .sd-store-content h3 {
+            font-family: "Cormorant Garamond", serif;
+            font-size: 42px;
+            line-height: 1.1;
+            color: var(--sd-wine);
+            margin-bottom: 20px;
+        }
+
+        .sd-store-content p {
+            font-size: 15px;
+            line-height: 1.9;
+            color: var(--sd-muted);
+            margin-bottom: 16px;
+        }
+
+        .sd-store-features {
+            display: grid;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .sd-store-feature {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            font-size: 14px;
+            color: var(--sd-wine);
+        }
+
+        .sd-store-feature i {
+            color: var(--sd-gold);
+            font-size: 18px;
+        }
+
+        /* SHOP INFORMATION CARDS */
+
+        .sd-info-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 18px;
+            margin-top: 45px;
+        }
+
+        .sd-info-card {
+            min-width: 0;
+            background: #ffffff;
+            border: 1px solid #b7956040;
+            border-radius: 10px;
+            padding: 28px 15px;
+            text-align: center;
+            box-shadow: 0 5px 20px #45112408;
+            transition: transform 0.3s ease;
+        }
+
+        .sd-info-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .sd-info-icon {
+            display: grid;
+            place-items: center;
+            width: 58px;
+            height: 58px;
+            margin: 0 auto 16px;
+            background: #f4ebdd;
+            border-radius: 50%;
+            color: #92713e;
+            font-size: 23px;
+        }
+
+        .sd-info-card h3 {
+            font-family: "Cormorant Garamond", serif;
+            font-size: 25px;
+            color: var(--sd-wine);
+            margin-bottom: 10px;
+        }
+
+        .sd-info-card p {
+            font-size: 13px;
+            line-height: 1.7;
+            color: var(--sd-muted);
+            overflow-wrap: anywhere;
+        }
+
+        .sd-info-card a {
+            color: var(--sd-wine);
+            text-decoration: none;
+        }
+
+        /* BUTTONS */
+
+        .sd-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 25px;
+            background: var(--sd-wine);
+            color: #ffffff;
+            border: 1px solid var(--sd-wine);
+            border-radius: 5px;
+            font-family: "Jost", sans-serif;
+            font-size: 13px;
+            font-weight: 500;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .sd-button:hover {
+            background: var(--sd-dark);
+            color: #ffffff;
+        }
+
+        .sd-button-outline {
+            background: transparent;
+            color: var(--sd-wine);
+        }
+
+        .sd-button-whatsapp {
+            background: #198754;
+            border-color: #198754;
+        }
+
+        .sd-button-whatsapp:hover {
+            background: #116b41;
+        }
+
+        .sd-button[aria-disabled="true"] {
+            opacity: 0.55;
+            cursor: not-allowed;
+        }
+
+        .sd-button-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        /* OWNER / FOUNDER SECTION */
+
+        .sd-founder-section {
+            background: #eee4d6;
+            border-top: 1px solid #b7956040;
+            border-bottom: 1px solid #b7956040;
+        }
+
+        .sd-founder-layout {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 65px;
+            align-items: center;
+            max-width: 1050px;
+            margin: auto;
+        }
+
+        .sd-owner-photo {
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+            max-width: 360px;
+            aspect-ratio: 3 / 4;
+            margin: auto;
+            border: 5px solid #f9f5ee;
+            outline: 1px solid var(--sd-gold);
+            border-radius: 160px 160px 12px 12px;
+            background: #e3d6c5;
+            box-shadow: 0 12px 35px #45112415;
+        }
+
+        .sd-owner-photo img {
+            object-position: center top;
+        }
+
+        .sd-founder-content h3 {
+            font-family: "Cormorant Garamond", serif;
+            color: var(--sd-wine);
+            font-size: 45px;
+            line-height: 1.1;
+            margin: 10px 0;
+        }
+
+        .sd-owner-designation {
+            color: #92713e;
+            font-size: 11px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+        }
+
+        .sd-founder-content p {
+            color: var(--sd-muted);
+            font-size: 15px;
+            line-height: 1.9;
+            margin-top: 18px;
+        }
+
+        .sd-founder-quote {
+            border-left: 2px solid var(--sd-gold);
+            padding: 15px 20px;
+            margin-top: 25px;
+            color: var(--sd-wine);
+            font-family: "Cormorant Garamond", serif;
+            font-size: 26px;
+            font-style: italic;
+            line-height: 1.4;
+        }
+
+        /* WHY SHOP WITH US */
+
+        .sd-benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .sd-benefit {
+            padding: 30px 20px;
+            text-align: center;
+            background: #ffffff;
+            border: 1px solid #b7956040;
+            border-radius: 8px;
+        }
+
+        .sd-benefit i {
+            color: var(--sd-gold);
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+
+        .sd-benefit h3 {
+            font-family: "Cormorant Garamond", serif;
+            font-size: 28px;
+            color: var(--sd-wine);
+            margin-bottom: 10px;
+        }
+
+        .sd-benefit p {
+            color: var(--sd-muted);
+            font-size: 13px;
+            line-height: 1.8;
+        }
+
+        /* LOCATION GUIDE VIDEO */
+
+        .sd-video-section {
+            background:
+                radial-gradient(
+                    ellipse at top,
+                    #873d52,
+                    transparent 80%
+                ),
+                var(--sd-dark);
+            color: var(--sd-light-gold);
+        }
+
+        .sd-video-section .sd-section-heading h2 {
+            color: #fff1d7;
+        }
+
+        .sd-video-section .sd-eyebrow {
+            color: var(--sd-light-gold);
+        }
+
+        .sd-video-section .sd-section-heading p {
+            color: #e8d6c7;
+        }
+
+        .sd-video-wrapper {
+            max-width: 950px;
+            margin: auto;
+            padding: 8px;
+            border: 1px solid #b7956080;
+            border-radius: 12px;
+            background: #ffffff08;
+        }
+
+        .sd-video-container {
+            position: relative;
+            display: grid;
+            place-items: center;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+            border-radius: 7px;
+            background: #2c101c;
+        }
+
+        .sd-video-placeholder {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            padding: 25px;
+            text-align: center;
+            color: var(--sd-light-gold);
+        }
+
+        .sd-video-placeholder i {
+            font-size: 65px;
+        }
+
+        .sd-video-placeholder h3 {
+            font-family: "Cormorant Garamond", serif;
+            font-size: 32px;
+        }
+
+        .sd-video-placeholder p {
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .sd-video-container video {
+            display: none;
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            inset: 0;
+            object-fit: contain;
+            background: #000000;
+        }
+
+        .sd-video-container.has-video video {
+            display: block;
+        }
+
+        .sd-video-container.has-video .sd-video-placeholder {
+            display: none;
+        }
+
+        .sd-video-caption {
+            text-align: center;
+            font-size: 12px;
+            color: #e8d6c7;
+            margin-top: 20px;
+        }
+
+        /* GOOGLE MAPS */
+
+        .sd-location-layout {
+            display: grid;
+            grid-template-columns: 1.4fr 0.8fr;
+            gap: 30px;
+            align-items: stretch;
+        }
+
+        .sd-map-container {
+            position: relative;
+            min-height: 380px;
+            overflow: hidden;
+            background: #eae2d5;
+            border: 1px solid #b7956066;
+            border-radius: 10px;
+        }
+
+        .sd-map-container iframe {
+            position: absolute;
+            inset: 0;
+            display: none;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .sd-map-container.has-map iframe {
+            display: block;
+        }
+
+        .sd-map-container.has-map .sd-map-placeholder {
+            display: none;
+        }
+
+        .sd-map-placeholder {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            text-align: center;
+            color: #92713e;
+            padding: 20px;
+        }
+
+        .sd-map-placeholder i {
+            font-size: 55px;
+        }
+
+        .sd-location-card {
+            padding: 30px;
+            background: #ffffff;
+            border: 1px solid #b7956040;
+            border-radius: 10px;
+        }
+
+        .sd-location-card h3 {
+            font-family: "Cormorant Garamond", serif;
+            font-size: 34px;
+            color: var(--sd-wine);
+            margin-bottom: 25px;
+        }
+
+        .sd-location-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 13px;
+            margin-bottom: 22px;
+        }
+
+        .sd-location-item i {
+            width: 20px;
+            flex-shrink: 0;
+            color: var(--sd-gold);
+            font-size: 18px;
+            margin-top: 4px;
+        }
+
+        .sd-location-item strong {
+            display: block;
+            color: var(--sd-wine);
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .sd-location-item p {
+            font-size: 13px;
+            line-height: 1.8;
+            color: var(--sd-muted);
+            overflow-wrap: anywhere;
+        }
+
+        .sd-location-card .sd-button {
+            width: 100%;
+            margin-top: 8px;
+        }
+
+        /* FINAL INVITATION */
+
+        .sd-invitation {
+            text-align: center;
+            padding: 55px 20px;
+            background: #eee4d6;
+            border-top: 1px solid #b7956040;
+        }
+
+        .sd-invitation > i {
+            font-size: 30px;
+            color: var(--sd-gold);
+        }
+
+        .sd-invitation h2 {
+            font-family: "Cormorant Garamond", serif;
+            font-size: clamp(36px, 5vw, 55px);
+            color: var(--sd-wine);
+            margin: 15px 0;
+        }
+
+        .sd-invitation p {
+            max-width: 600px;
+            margin: auto;
+            font-size: 14px;
+            line-height: 1.9;
+            color: var(--sd-muted);
+        }
+
+        .sd-invitation .sd-button-row {
+            justify-content: center;
+        }
+
+        /* MOBILE RESPONSIVE DESIGN */
+
+        @media (max-width: 1024px) {
+
+            .sd-info-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+
+            .sd-store-layout {
+                gap: 25px;
+            }
+
+            .sd-founder-layout {
+                gap: 35px;
+            }
+
+        }
+
+        @media (max-width: 768px) {
+
+            .sd-heading {
+                padding: 12px 10px;
+            }
+
+            .sd-heading-frame {
+                padding: 28px 12px;
+            }
+
+            .sd-heading-eyebrow {
+                font-size: 8px;
+                letter-spacing: 2px;
+            }
+
+            .sd-crown {
+                font-size: 25px;
+                margin: 15px 0 10px;
+            }
+
+            .sd-heading h1 {
+                font-size: 44px;
+            }
+
+            .sd-heading p {
+                font-size: 12px;
+            }
+
+            .sd-tagline {
+                font-size: 8px;
+                letter-spacing: 2px;
+            }
+
+            .sd-breadcrumb {
+                font-size: 10px;
+                padding: 17px 4%;
+            }
+
+            .sd-section {
+                padding: 35px 4%;
+            }
+
+            .sd-section-heading {
+                margin-bottom: 25px;
+            }
+
+            .sd-section-heading h2 {
+                font-size: 38px;
+            }
+
+            .sd-section-heading p {
+                font-size: 12px;
+            }
+
+            .sd-eyebrow {
+                font-size: 9px;
+                letter-spacing: 2px;
+            }
+
+            .sd-store-layout,
+            .sd-founder-layout,
+            .sd-location-layout {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .sd-store-photo {
+                aspect-ratio: 4 / 3;
+            }
+
+            .sd-store-content {
+                text-align: center;
+            }
+
+            .sd-store-content h3 {
+                font-size: 34px;
+            }
+
+            .sd-store-content p {
+                font-size: 13px;
+            }
+
+            .sd-store-features {
+                text-align: left;
+                padding: 0 10px;
+            }
+
+            .sd-store-feature {
+                font-size: 12px;
+            }
+
+            .sd-info-grid {
+                gap: 12px;
+                margin-top: 30px;
+            }
+
+            .sd-info-card {
+                padding: 20px 10px;
+            }
+
+            .sd-info-card h3 {
+                font-size: 23px;
+            }
+
+            .sd-info-card p {
+                font-size: 11px;
+            }
+
+            .sd-info-icon {
+                width: 48px;
+                height: 48px;
+                font-size: 20px;
+            }
+
+            .sd-button-row {
+                justify-content: center;
+            }
+
+            .sd-button {
+                padding: 13px 18px;
+                font-size: 12px;
+            }
+
+            .sd-owner-photo {
+                max-width: 240px;
+            }
+
+            .sd-founder-content {
+                text-align: center;
+            }
+
+            .sd-founder-content h3 {
+                font-size: 36px;
+            }
+
+            .sd-founder-content p {
+                font-size: 13px;
+            }
+
+            .sd-founder-quote {
+                font-size: 23px;
+                text-align: left;
+            }
+
+            .sd-benefits-grid {
+                grid-template-columns: 1fr;
+                gap: 12px;
+            }
+
+            .sd-benefit {
+                padding: 25px 15px;
+            }
+
+            .sd-video-wrapper {
+                padding: 5px;
+            }
+
+            .sd-video-placeholder {
+                gap: 8px;
+                padding: 15px;
+            }
+
+            .sd-video-placeholder i {
+                font-size: 40px;
+            }
+
+            .sd-video-placeholder h3 {
+                font-size: 25px;
+            }
+
+            .sd-video-placeholder p {
+                font-size: 11px;
+            }
+
+            .sd-map-container {
+                min-height: 300px;
+            }
+
+            .sd-location-card {
+                padding: 22px;
+            }
+
+            .sd-invitation {
+                padding: 40px 20px;
+            }
+
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .sd-info-card,
+            .sd-button {
+                transition: none;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body class="sd-page">
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement">
+
+        Timeless Fashion &nbsp; ✦ &nbsp; Beautifully You
+
+    </div>
+
+    <!-- SAME NAVIGATION AS HOMEPAGE -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+            <button type="button"
+                    class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                    aria-controls="navLinks">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <a href="./index.html" class="brand">
+
+                <h1>NEW LOOK</h1>
+
+                <span>SUITS &amp; SAREES</span>
+
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+
+                <a href="./index.html">Home</a>
+
+                <a href="./index.html#collections">Collections</a>
+
+                <a href="./index.html#about">About Us</a>
+
+                <a href="./index.html#contact">Contact Us</a>
+
+                <a href="./shopdetails.html"
+                   aria-current="page">
+
+                    Shop Details &amp; Location
+
+                </a>
+
+            </nav>
+
+            <div class="nav-icons">
+
+                <a href="./index.html#collections"
+                   aria-label="Browse collections">
+
+                    <i class="fa-solid fa-bag-shopping"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <main>
+
+        <!-- ROYAL LANDING HEADING -->
+
+        <section class="sd-heading">
+
+            <div class="sd-heading-frame">
+
+                <span class="sd-heading-eyebrow">
+
+                    Your Destination For Ethnic Elegance
+
+                </span>
+
+                <i class="fa-solid fa-crown sd-crown"></i>
+
+                <h1>
+
+                    Shop Details<br>
+
+                    <em>&amp; Location</em>
+
+                </h1>
+
+                <div class="sd-divider">
+
+                    <i class="fa-solid fa-diamond"></i>
+
+                </div>
+
+                <p>
+
+                    Experience the beauty of tradition,
+                    exquisite craftsmanship and timeless fashion
+                    at New Look Suits &amp; Sarees.
+
+                </p>
+
+                <span class="sd-tagline">
+
+                    Tradition &nbsp; • &nbsp;
+                    Elegance &nbsp; • &nbsp;
+                    Hospitality
+
+                </span>
+
+            </div>
+
+        </section>
+
+        <!-- BREADCRUMB -->
+
+        <div class="sd-breadcrumb">
+
+            <a href="./index.html">Home</a>
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+            <span>Shop Details &amp; Location</span>
+
+        </div>
+
+        <!-- =================================
+             SHOP EXTERIOR AND INTRODUCTION
+        ================================== -->
+
+        <section class="sd-section">
+
+            <div class="sd-section-heading">
+
+                <span class="sd-eyebrow">
+
+                    The New Look Experience
+
+                </span>
+
+                <h2>Welcome to Our Store</h2>
+
+                <div class="sd-divider">
+
+                    <i class="fa-solid fa-diamond"></i>
+
+                </div>
+
+                <p>
+
+                    Discover a world of beautiful ethnic fashion,
+                    thoughtfully curated for every woman
+                    and every occasion.
+
+                </p>
+
+            </div>
+
+            <div class="sd-store-layout">
+
+                <!-- UPLOAD YOUR EXTERIOR SHOP PHOTO -->
+
+                <div class="sd-store-photo"
+                     id="sdStorePhoto">
+
+                    <div class="sd-photo-placeholder">
+
+                        <i class="fa-solid fa-store"></i>
+
+                        <span>Our Store Exterior</span>
+
+                    </div>
+
+                    <img id="sdStoreImage"
+                         alt="Exterior of New Look Suits and Sarees"
+                         loading="lazy">
+
+                </div>
+
+                <div class="sd-store-content">
+
+                    <span class="sd-eyebrow">
+
+                        Discover Timeless Fashion
+
+                    </span>
+
+                    <h3>
+
+                        New Look Suits &amp; Sarees
+
+                    </h3>
+
+                    <p>
+
+                        At New Look Suits &amp; Sarees, we believe
+                        that every outfit tells a story.
+                        Our collections celebrate the richness of
+                        traditional fashion while embracing
+                        contemporary elegance.
+
+                    </p>
+
+                    <p>
+
+                        From beautiful bridal ensembles and royal
+                        Farshi and Gharara designs to Pakistani suits,
+                        elegant sarees and comfortable everyday wear,
+                        discover styles for life's special moments.
+
+                    </p>
+
+                    <div class="sd-store-features">
+
+                        <div class="sd-store-feature">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Exclusive Bridal and Ethnic Collections
+
+                        </div>
+
+                        <div class="sd-store-feature">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Traditional and Contemporary Fashion
+
+                        </div>
+
+                        <div class="sd-store-feature">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Personalised Shopping Assistance
+
+                        </div>
+
+                        <div class="sd-store-feature">
+
+                            <i class="fa-solid fa-circle-check"></i>
+
+                            Styles for Every Special Occasion
+
+                        </div>
+
+                    </div>
+
+                    <div class="sd-button-row">
+
+                        <a href="./index.html#collections"
+                           class="sd-button">
+
+                            Explore Collections
+
+                            <i class="fa-solid fa-arrow-right-long"></i>
+
+                        </a>
+
+                        <a href="#store-location"
+                           class="sd-button sd-button-outline">
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            Find Our Store
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- SHOP INFORMATION CARDS -->
+
+            <div class="sd-info-grid">
+
+                <article class="sd-info-card">
+
+                    <div class="sd-info-icon">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                    </div>
+
+                    <h3>Call Us</h3>
+
+                    <p>
+
+                        <a id="sdPhoneLink">
+
+                            86868686
+
+                        </a>
+
+                    </p>
+
+                </article>
+
+                <article class="sd-info-card">
+
+                    <div class="sd-info-icon">
+
+                        <i class="fa-solid fa-clock"></i>
+
+                    </div>
+
+                    <h3>Store Timings</h3>
+
+                    <p id="sdTimingText">
+
+                        Contact us for opening hours.
+
+                    </p>
+
+                </article>
+
+                <article class="sd-info-card">
+
+                    <div class="sd-info-icon">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                    </div>
+
+                    <h3>Visit Our Store</h3>
+
+                    <p>
+
+                        <a href="#store-location">
+
+                            View Store Location
+
+                        </a>
+
+                    </p>
+
+                </article>
+
+                <article class="sd-info-card">
+
+                    <div class="sd-info-icon">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                    </div>
+
+                    <h3>WhatsApp Us</h3>
+
+                    <p>
+
+                        <a id="sdInfoWhatsApp"
+                           class="whatsapp-contact">
+
+                            Shopping Enquiries
+
+                        </a>
+
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             OWNER / FOUNDER SECTION
+        ================================== -->
+
+        <section class="sd-founder-section">
+
+            <div class="sd-section">
+
+                <div class="sd-section-heading">
+
+                    <span class="sd-eyebrow">
+
+                        The Vision Behind New Look
+
+                    </span>
+
+                    <h2>Meet Our Founder</h2>
+
+                    <div class="sd-divider">
+
+                        <i class="fa-solid fa-diamond"></i>
+
+                    </div>
+
+                </div>
+
+                <div class="sd-founder-layout">
+
+                    <!-- UPLOAD OWNER PHOTO HERE -->
+
+                    <div class="sd-owner-photo"
+                         id="sdOwnerPhoto">
+
+                        <div class="sd-photo-placeholder">
+
+                            <i class="fa-solid fa-user-tie"></i>
+
+                            <span>Founder Photograph</span>
+
+                        </div>
+
+                        <img id="sdOwnerImage"
+                             alt="Founder of New Look Suits and Sarees"
+                             loading="lazy">
+
+                    </div>
+
+                    <div class="sd-founder-content">
+
+                        <span class="sd-eyebrow">
+
+                            Passion For Fashion
+
+                        </span>
+
+                        <h3 id="sdOwnerName">
+
+                            Our Founder
+
+                        </h3>
+
+                        <span class="sd-owner-designation">
+
+                            Founder &amp; Owner
+
+                        </span>
+
+                        <p>
+
+                            New Look Suits &amp; Sarees is built
+                            around a simple vision: to celebrate
+                            the beauty of ethnic fashion and help
+                            every customer discover an outfit
+                            that feels truly special.
+
+                        </p>
+
+                        <p>
+
+                            Our focus is on beautiful collections,
+                            thoughtful service and a welcoming
+                            shopping experience for every customer
+                            who visits our store.
+
+                        </p>
+
+                        <p>
+
+                            We look forward to welcoming you
+                            and helping you find the perfect
+                            look for your next celebration.
+
+                        </p>
+
+                        <div class="sd-founder-quote">
+
+                            Celebrating tradition through fashion,
+                            elegance and meaningful customer
+                            relationships.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             WHY SHOP WITH US
+        ================================== -->
+
+        <section class="sd-section">
+
+            <div class="sd-section-heading">
+
+                <span class="sd-eyebrow">
+
+                    The New Look Difference
+
+                </span>
+
+                <h2>Why Shop With Us?</h2>
+
+                <div class="sd-divider">
+
+                    <i class="fa-solid fa-diamond"></i>
+
+                </div>
+
+            </div>
+
+            <div class="sd-benefits-grid">
+
+                <article class="sd-benefit">
+
+                    <i class="fa-solid fa-gem"></i>
+
+                    <h3>Beautiful Collections</h3>
+
+                    <p>
+
+                        Discover elegant designs inspired by
+                        traditional craftsmanship and modern fashion.
+
+                    </p>
+
+                </article>
+
+                <article class="sd-benefit">
+
+                    <i class="fa-solid fa-heart"></i>
+
+                    <h3>Personalised Service</h3>
+
+                    <p>
+
+                        Find styles that complement your
+                        preferences, personality and occasion.
+
+                    </p>
+
+                </article>
+
+                <article class="sd-benefit">
+
+                    <i class="fa-solid fa-crown"></i>
+
+                    <h3>Every Special Occasion</h3>
+
+                    <p>
+
+                        From weddings and festive celebrations
+                        to everyday elegance, explore our
+                        diverse ethnic wear collections.
+
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             VIDEO GUIDE TO OUR STORE
+        ================================== -->
+
+        <section class="sd-video-section">
+
+            <div class="sd-section">
+
+                <div class="sd-section-heading">
+
+                    <span class="sd-eyebrow">
+
+                        Your Journey To New Look
+
+                    </span>
+
+                    <h2>How to Reach Our Store</h2>
+
+                    <div class="sd-divider">
+
+                        <i class="fa-solid fa-diamond"></i>
+
+                    </div>
+
+                    <p>
+
+                        Watch our location guide to recognise
+                        nearby landmarks, follow the route
+                        and find our store with ease.
+
+                    </p>
+
+                </div>
+
+                <div class="sd-video-wrapper">
+
+                    <div class="sd-video-container"
+                         id="sdVideoContainer">
+
+                        <div class="sd-video-placeholder">
+
+                            <i class="fa-regular fa-circle-play"></i>
+
+                            <h3>Store Location Guide</h3>
+
+                            <p>
+
+                                Our video guide will be available soon.
+
+                            </p>
+
+                        </div>
+
+                        <!-- UPLOAD YOUR LOCATION VIDEO -->
+
+                        <video id="sdLocationVideo"
+                               controls
+                               playsinline
+                               preload="none">
+
+                            Your browser does not support video playback.
+
+                        </video>
+
+                    </div>
+
+                </div>
+
+                <p class="sd-video-caption">
+
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    Follow our location guide for your next visit.
+
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- =================================
+             GOOGLE MAPS AND SHOP ADDRESS
+        ================================== -->
+
+        <section class="sd-section"
+                 id="store-location">
+
+            <div class="sd-section-heading">
+
+                <span class="sd-eyebrow">
+
+                    We Look Forward To Seeing You
+
+                </span>
+
+                <h2>Find Our Store</h2>
+
+                <div class="sd-divider">
+
+                    <i class="fa-solid fa-diamond"></i>
+
+                </div>
+
+                <p>
+
+                    Find our exact location and plan your
+                    visit using Google Maps.
+
+                </p>
+
+            </div>
+
+            <div class="sd-location-layout">
+
+                <!-- GOOGLE MAPS -->
+
+                <div class="sd-map-container"
+                     id="sdMapContainer">
+
+                    <div class="sd-map-placeholder">
+
+                        <i class="fa-solid fa-map-location-dot"></i>
+
+                        <strong>Our Store Location</strong>
+
+                        <span>
+
+                            Google Maps location coming soon.
+
+                        </span>
+
+                    </div>
+
+                    <iframe id="sdGoogleMap"
+                            title="New Look Suits and Sarees location"
+                            loading="lazy"
+                            allowfullscreen
+                            referrerpolicy="no-referrer-when-downgrade">
+
+                    </iframe>
+
+                </div>
+
+                <!-- ADDRESS AND CONTACT DETAILS -->
+
+                <div class="sd-location-card">
+
+                    <h3>Store Information</h3>
+
+                    <div class="sd-location-item">
+
+                        <i class="fa-solid fa-store"></i>
+
+                        <div>
+
+                            <strong>Store Name</strong>
+
+                            <p>New Look Suits &amp; Sarees</p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="sd-location-item">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <div>
+
+                            <strong>Shop Address</strong>
+
+                            <p id="sdAddress">
+
+                                Complete address coming soon.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="sd-location-item">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        <div>
+
+                            <strong>Contact Number</strong>
+
+                            <p id="sdContactNumber">
+
+                                86868686
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="sd-location-item">
+
+                        <i class="fa-solid fa-clock"></i>
+
+                        <div>
+
+                            <strong>Opening Hours</strong>
+
+                            <p id="sdLocationTimings">
+
+                                Contact us for opening hours.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="sd-location-item">
+
+                        <i class="fa-solid fa-map-pin"></i>
+
+                        <div>
+
+                            <strong>Nearby Landmark</strong>
+
+                            <p id="sdLandmark">
+
+                                Landmark details coming soon.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <a id="sdDirections"
+                       class="sd-button">
+
+                        <i class="fa-solid fa-location-arrow"></i>
+
+                        Get Directions
+
+                    </a>
+
+                    <a id="sdLocationWhatsApp"
+                       class="sd-button sd-button-whatsapp whatsapp-contact">
+
+                        <i class="fa-brands fa-whatsapp"></i>
+
+                        Contact on WhatsApp
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FINAL STORE INVITATION -->
+
+        <section class="sd-invitation">
+
+            <i class="fa-solid fa-crown"></i>
+
+            <h2>
+
+                We Look Forward to Welcoming You
+
+            </h2>
+
+            <div class="sd-divider">
+
+                <i class="fa-solid fa-diamond"></i>
+
+            </div>
+
+            <p>
+
+                Visit New Look Suits &amp; Sarees and discover
+                beautiful fashion for your most cherished moments.
+                Let us help you find an outfit that reflects
+                your unique elegance.
+
+            </p>
+
+            <div class="sd-button-row">
+
+                <a href="./index.html#collections"
+                   class="sd-button">
+
+                    Explore Our Collections
+
+                    <i class="fa-solid fa-arrow-right-long"></i>
+
+                </a>
+
+                <a id="sdCallButton"
+                   class="sd-button sd-button-outline">
+
+                    <i class="fa-solid fa-phone"></i>
+
+                    Call Our Store
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- SAME FOOTER AS MAIN WEBSITE -->
+
+    <footer id="contact">
+
+        <h2>NEW LOOK</h2>
+
+        <span class="footer-eyebrow">
+
+            SUITS &amp; SAREES
+
+        </span>
+
+        <p>Tradition. Elegance. You.</p>
+
+        <div class="footer-links">
+
+            <a href="./index.html">Home</a>
+
+            <a href="./index.html#collections">Collections</a>
+
+            <a href="./index.html#about">About Us</a>
+
+            <a href="./index.html#contact">Contact Us</a>
+
+            <a href="./shopdetails.html">
+
+                Shop Details &amp; Location
+
+            </a>
+
+        </div>
+
+        <div class="social-links">
+
+            <a href="https://www.instagram.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Instagram">
+
+                <i class="fa-brands fa-instagram"></i>
+
+            </a>
+
+            <a id="sdFooterWhatsApp"
+               class="whatsapp-contact"
+               aria-label="WhatsApp">
+
+                <i class="fa-brands fa-whatsapp"></i>
+
+            </a>
+
+        </div>
+
+        <div class="copyright">
+
+            &copy; <span id="year">2026</span>
+
+            New Look Suits &amp; Sarees.
+
+            All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+    <!-- FLOATING WHATSAPP -->
+
+    <a id="sdFloatingWhatsApp"
+       class="whatsapp whatsapp-contact"
+       aria-label="Contact us on WhatsApp">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+    </a>
+
+    <!-- =====================================
+         SHOP DETAILS SETTINGS AND JAVASCRIPT
+
+         EDIT YOUR SHOP INFORMATION HERE
+    ====================================== -->
+
+    <script>
+
+        (function () {
+
+            "use strict";
+
+            /* =================================
+               EDIT ONLY THESE DETAILS LATER
+            ================================== */
+
+            const SHOP = {
+
+                phone: "86868686",
+
+                whatsapp: "",
+
+                ownerName: "Our Founder",
+
+                address: "Complete address coming soon.",
+
+                timings: "Contact us for opening hours.",
+
+                landmark: "Landmark details coming soon.",
+
+                storePhoto: "./images/shop/shop-outside.jpg",
+
+                ownerPhoto: "./images/shop/owner.jpg",
+
+                locationVideo: "./images/shop/location-video.mp4",
+
+                googleMapsEmbed: "",
+
+                googleMapsDirections: ""
+
+            };
+
+            /* =================================
+               DISPLAY SHOP INFORMATION
+            ================================== */
+
+            document.getElementById("sdPhoneLink")
+                .textContent = SHOP.phone;
+
+            document.getElementById("sdContactNumber")
+                .textContent = SHOP.phone;
+
+            document.getElementById("sdOwnerName")
+                .textContent = SHOP.ownerName;
+
+            document.getElementById("sdAddress")
+                .textContent = SHOP.address;
+
+            document.getElementById("sdTimingText")
+                .textContent = SHOP.timings;
+
+            document.getElementById("sdLocationTimings")
+                .textContent = SHOP.timings;
+
+            document.getElementById("sdLandmark")
+                .textContent = SHOP.landmark;
+
+            /* DISABLE UNAVAILABLE LINKS */
+
+            function disableLink(element, message) {
+
+                element.removeAttribute("href");
+
+                element.setAttribute("aria-disabled", "true");
+
+                element.setAttribute("title", message);
+
+                element.addEventListener("click", function (event) {
+
+                    event.preventDefault();
+
+                });
+
+            }
+
+            /* =================================
+               PHONE CALL BUTTONS
+            ================================== */
+
+            const phoneDigits = SHOP.phone.replace(/\D/g, "");
+
+            const phoneLinks = [
+
+                document.getElementById("sdPhoneLink"),
+
+                document.getElementById("sdCallButton")
+
+            ];
+
+            phoneLinks.forEach(function (link) {
+
+                if (phoneDigits.length === 10) {
+
+                    link.href = "tel:+91" + phoneDigits;
+
+                } else if (
+                    phoneDigits.length === 12 &&
+                    phoneDigits.startsWith("91")
+                ) {
+
+                    link.href = "tel:+" + phoneDigits;
+
+                } else {
+
+                    disableLink(
+                        link,
+                        "Complete mobile number coming soon."
+                    );
+
+                }
+
+            });
+
+            /* =================================
+               AUTOMATIC PHOTO LOADING
+            ================================== */
+
+            function loadPhoto(containerId, imageId, imagePath) {
+
+                const container =
+                    document.getElementById(containerId);
+
+                const image =
+                    document.getElementById(imageId);
+
+                if (!imagePath) {
+
+                    return;
+
+                }
+
+                image.addEventListener("load", function () {
+
+                    container.classList.add("has-image");
+
+                });
+
+                image.addEventListener("error", function () {
+
+                    container.classList.remove("has-image");
+
+                });
+
+                image.src = imagePath;
+
+            }
+
+            loadPhoto(
+
+                "sdStorePhoto",
+
+                "sdStoreImage",
+
+                SHOP.storePhoto
+
+            );
+
+            loadPhoto(
+
+                "sdOwnerPhoto",
+
+                "sdOwnerImage",
+
+                SHOP.ownerPhoto
+
+            );
+
+            /* =================================
+               LOCATION VIDEO
+            ================================== */
+
+            const video =
+                document.getElementById("sdLocationVideo");
+
+            const videoContainer =
+                document.getElementById("sdVideoContainer");
+
+            if (SHOP.locationVideo) {
+
+                video.addEventListener("loadedmetadata", function () {
+
+                    videoContainer.classList.add("has-video");
+
+                });
+
+                video.addEventListener("error", function () {
+
+                    videoContainer.classList.remove("has-video");
+
+                });
+
+                video.preload = "metadata";
+
+                video.src = SHOP.locationVideo;
+
+            }
+
+            /* =================================
+               GOOGLE MAPS EMBED
+            ================================== */
+
+            const googleMap =
+                document.getElementById("sdGoogleMap");
+
+            const mapContainer =
+                document.getElementById("sdMapContainer");
+
+            if (
+                SHOP.googleMapsEmbed.startsWith(
+                    "https://www.google.com/maps/embed"
+                )
+            ) {
+
+                googleMap.src = SHOP.googleMapsEmbed;
+
+                mapContainer.classList.add("has-map");
+
+            }
+
+            /* =================================
+               GOOGLE MAPS DIRECTIONS
+            ================================== */
+
+            const directionsButton =
+                document.getElementById("sdDirections");
+
+            if (
+                SHOP.googleMapsDirections.startsWith("https://")
+            ) {
+
+                directionsButton.href =
+                    SHOP.googleMapsDirections;
+
+                directionsButton.target = "_blank";
+
+                directionsButton.rel = "noopener noreferrer";
+
+            } else {
+
+                disableLink(
+
+                    directionsButton,
+
+                    "Store location coming soon."
+
+                );
+
+            }
+
+            /* =================================
+               WHATSAPP CONTACT BUTTONS
+            ================================== */
+
+            const whatsappNumber =
+                SHOP.whatsapp.replace(/\D/g, "");
+
+            const whatsappMessage =
+
+                "Hello New Look Suits & Sarees! " +
+
+                "I would like to know more about your store, " +
+
+                "collections and location. " +
+
+                "Please assist me. Thank you.";
+
+            const whatsappIds = [
+
+                "sdInfoWhatsApp",
+
+                "sdLocationWhatsApp",
+
+                "sdFooterWhatsApp",
+
+                "sdFloatingWhatsApp"
+
+            ];
+
+            whatsappIds.forEach(function (id) {
+
+                const link = document.getElementById(id);
+
+                if (
+                    whatsappNumber.length === 12 &&
+                    whatsappNumber.startsWith("91")
+                ) {
+
+                    link.href =
+
+                        "https://wa.me/" +
+
+                        whatsappNumber +
+
+                        "?text=" +
+
+                        encodeURIComponent(whatsappMessage);
+
+                    link.target = "_blank";
+
+                    link.rel = "noopener noreferrer";
+
+                } else {
+
+                    disableLink(
+
+                        link,
+
+                        "WhatsApp number coming soon."
+
+                    );
+
+                }
+
+            });
+
+            /* COPYRIGHT YEAR */
+
+            document.getElementById("year").textContent =
+
+                new Date().getFullYear();
+
+        })();
+
+    </script>
+
+</body>
+
+</html>
